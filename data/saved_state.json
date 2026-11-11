@@ -1,0 +1,169 @@
+{
+  "armada": [
+    {
+      "tipe": "Kendaraan Listrik (EV)",
+      "id_armada": "EV-01",
+      "nama_kendaraan": "UNESA Eco-Van 1",
+      "lokasi_saat_ini": "Pusat Logistik Ketintang",
+      "status_operasional": "Tersedia",
+      "kapasitas_maksimal_kg": 350.0,
+      "biaya_dasar_km": 3000.0,
+      "total_jarak_km": 0.0,
+      "waktu_dibuat": "2026-11-11 15:37:40",
+      "riwayat_perjalanan": [],
+      "persentase_baterai": 95.0,
+      "kapasitas_baterai_kwh": 45.0,
+      "konsumsi_kwh_per_km": 0.18
+    },
+    {
+      "tipe": "Kendaraan Listrik (EV)",
+      "id_armada": "EV-02",
+      "nama_kendaraan": "UNESA Eco-Van 2",
+      "lokasi_saat_ini": "Gedung Rektorat UNESA",
+      "status_operasional": "Tersedia",
+      "kapasitas_maksimal_kg": 400.0,
+      "biaya_dasar_km": 3000.0,
+      "total_jarak_km": 0.0,
+      "waktu_dibuat": "2026-11-11 15:37:40",
+      "riwayat_perjalanan": [],
+      "persentase_baterai": 80.0,
+      "kapasitas_baterai_kwh": 50.0,
+      "konsumsi_kwh_per_km": 0.18
+    },
+    {
+      "tipe": "Sepeda Kargo Kampus",
+      "id_armada": "CB-01",
+      "nama_kendaraan": "Sepeda Kargo Vokasi",
+      "lokasi_saat_ini": "Gedung K10 Vokasi (D4 MI)",
+      "status_operasional": "Tersedia",
+      "kapasitas_maksimal_kg": 45.0,
+      "biaya_dasar_km": 1500.0,
+      "total_jarak_km": 0.0,
+      "waktu_dibuat": "2026-11-11 15:37:40",
+      "riwayat_perjalanan": [],
+      "bantuan_listrik": true,
+      "insentif_gowes_per_km": 2000.0
+    },
+    {
+      "tipe": "Sepeda Kargo Kampus",
+      "id_armada": "CB-02",
+      "nama_kendaraan": "Sepeda Kargo Asrama",
+      "lokasi_saat_ini": "Asrama Mahasiswa",
+      "status_operasional": "Tersedia",
+      "kapasitas_maksimal_kg": 35.0,
+      "biaya_dasar_km": 1500.0,
+      "total_jarak_km": 0.0,
+      "waktu_dibuat": "2026-11-11 15:37:40",
+      "riwayat_perjalanan": [],
+      "bantuan_listrik": false,
+      "insentif_gowes_per_km": 2000.0
+    },
+    {
+      "tipe": "Truk Daur Ulang (Heavy Duty)",
+      "id_armada": "TK-01",
+      "nama_kendaraan": "Truk Daur Ulang TPST",
+      "lokasi_saat_ini": "TPST & Bank Sampah Terpadu",
+      "status_operasional": "Tersedia",
+      "kapasitas_maksimal_kg": 1500.0,
+      "biaya_dasar_km": 4500.0,
+      "total_jarak_km": 0.0,
+      "waktu_dibuat": "2026-11-11 15:37:40",
+      "riwayat_perjalanan": [],
+      "konsumsi_liter_per_km": 0.22,
+      "ada_kompaktor": true
+    }
+  ],
+  "layanan": [
+    {
+      "id_layanan": "REQ-101",
+      "tipe_layanan": "Reguler",
+      "nama_pengirim": "Laboratorium D4 MI",
+      "asal": "Gedung K10 Vokasi (D4 MI)",
+      "tujuan": "TPST & Bank Sampah Terpadu",
+      "berat_muatan_kg": 18.5,
+      "deskripsi_barang": "Kardus Modul Kuliah & Kertas Arsip",
+      "kategori_sampah": "Kertas HVS & Kardus Arsip Fakultas",
+      "status": "Menunggu Dispatch",
+      "armada_assigned": "-",
+      "biaya_akhir": 0.0,
+      "waktu_permintaan": "2026-11-11 15:37:40",
+      "instruksi_penanganan": "Penanganan Standar: Pastikan muatan tertata rapi dan terikat aman."
+    },
+    {
+      "id_layanan": "REQ-102",
+      "tipe_layanan": "Express Prioritas",
+      "nama_pengirim": "Bagian Akademik Rektorat",
+      "asal": "Gedung Rektorat UNESA",
+      "tujuan": "Gedung K10 Vokasi (D4 MI)",
+      "berat_muatan_kg": 5.0,
+      "deskripsi_barang": "Dokumen Berita Acara Ujian UAS",
+      "kategori_sampah": "Dokumen Penting",
+      "status": "Menunggu Dispatch",
+      "armada_assigned": "-",
+      "biaya_akhir": 0.0,
+      "waktu_permintaan": "2026-11-11 15:37:40",
+      "instruksi_penanganan": "PRIORITAS TINGGI (Garansi 15 Menit): Antarkan langsung tanpa jeda transit."
+    },
+    {
+      "id_layanan": "REQ-103",
+      "tipe_layanan": "Khusus B3 / E-Waste",
+      "nama_pengirim": "Teknisi Lab Komputer",
+      "asal": "Gedung K10 Vokasi (D4 MI)",
+      "tujuan": "TPST & Bank Sampah Terpadu",
+      "berat_muatan_kg": 32.0,
+      "deskripsi_barang": "Komponen Motherboard & Kabel Rusak",
+      "kategori_sampah": "E-Waste Komputer & Kabel Lab MI",
+      "status": "Menunggu Dispatch",
+      "armada_assigned": "-",
+      "biaya_akhir": 0.0,
+      "waktu_permintaan": "2026-11-11 15:37:40",
+      "instruksi_penanganan": "BAHAYA B3 / E-WASTE (Level: Tinggi): Gunakan sarung tangan pelindung, tempatkan di kontainer tahan bocor & antarkan langsung ke TPST B3."
+    }
+  ],
+  "operator": [
+    {
+      "id_operator": "OP-01",
+      "nama": "Dilla Angelina Damiri",
+      "nim_nip": "25091397095",
+      "kontak": "081234567095",
+      "armada_keahlian": "Van Listrik & Sepeda",
+      "status": "Tersedia",
+      "rating_hijau": 4.84,
+      "total_trip": 1,
+      "karbon_dihemat_kg": 4.2
+    },
+    {
+      "id_operator": "OP-02",
+      "nama": "Rafael Maulana",
+      "nim_nip": "25091397111",
+      "kontak": "081234567111",
+      "armada_keahlian": "Sepeda Kargo",
+      "status": "Tersedia",
+      "rating_hijau": 4.82,
+      "total_trip": 1,
+      "karbon_dihemat_kg": 2.8
+    },
+    {
+      "id_operator": "OP-03",
+      "nama": "Andrasena Nugraha",
+      "nim_nip": "25091397129",
+      "kontak": "081234567129",
+      "armada_keahlian": "Truk Daur Ulang & EV",
+      "status": "Tersedia",
+      "rating_hijau": 4.84,
+      "total_trip": 1,
+      "karbon_dihemat_kg": 6.5
+    },
+    {
+      "id_operator": "OP-04",
+      "nama": "Budi Santoso (Driver Kampus)",
+      "nim_nip": "19880521",
+      "kontak": "081234567890",
+      "armada_keahlian": "Semua",
+      "status": "Tersedia",
+      "rating_hijau": 4.8,
+      "total_trip": 0,
+      "karbon_dihemat_kg": 0.0
+    }
+  ]
+}
