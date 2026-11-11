@@ -1,0 +1,142 @@
+digraph EcoLogixUML {
+    graph [
+        rankdir=BT,
+        bgcolor="#ffffff",
+        nodesep=0.7,
+        ranksep=0.9,
+        fontname="Segoe UI",
+        fontsize=12,
+        pad="0.4"
+    ];
+    node [
+        shape=record,
+        style="filled",
+        fillcolor="#f8fafc",
+        color="#334155",
+        fontname="Segoe UI",
+        fontsize=10,
+        penwidth=1.5
+    ];
+    edge [
+        color="#047857",
+        fontname="Segoe UI",
+        fontsize=9,
+        penwidth=1.3
+    ];
+
+    // ==========================================
+    // ARMADA HIERARCHY (Inheritance & Encapsulation)
+    // ==========================================
+
+    Armada [
+        fillcolor="#ecfdf5",
+        color="#059669",
+        label="{«abstract»\nArmada|+ _id_armada : str\l# _nama_kendaraan : str\l# _lokasi_saat_ini : str\l# _status_operasional : str\l- __kapasitas_maksimal_kg : float\l- __biaya_dasar_km : float\l- __total_jarak_km : float\l- __riwayat_perjalanan : List[dict]\l|+ get_kapasitas_maksimal_kg() : float\l+ set_kapasitas_maksimal_kg(val: float) : void\l+ get_biaya_dasar_km() : float\l+ set_biaya_dasar_km(val: float) : void\l+ tambah_jarak_tempuh(jarak: float) : void\l+ catat_perjalanan(...) : void\l«abstract» + hitung_biaya_operasional(jarak, berat) : float\l«abstract» + hitung_emisi_karbon(jarak, berat) : float\l«abstract» + estimasi_kecepatan_rata_rata() : float\l«abstract» + get_tipe_armada() : str\l+ to_dict() : dict\l}"
+    ];
+
+    KendaraanListrik [
+        label="{KendaraanListrik|- __kapasitas_baterai_kwh : float\l- __konsumsi_kwh_per_km : float\l- __persentase_baterai : float\l|+ isi_daya(persen: float) : void\l+ kurangi_baterai_karena_perjalanan(jarak: float) : void\l+ hitung_biaya_operasional(jarak, berat) : float [override]\l+ hitung_emisi_karbon(jarak, berat) : float [override]\l+ estimasi_kecepatan_rata_rata() : float [override]\l+ get_tipe_armada() : str [override]\l}"
+    ];
+
+    SepedaKargo [
+        label="{SepedaKargo|- __bantuan_listrik : bool\l- __insentif_gowes_per_km : float\l|+ set_bantuan_listrik(status: bool) : void\l+ hitung_biaya_operasional(jarak, berat) : float [override]\l+ hitung_emisi_karbon(jarak, berat) : float [override=0.0]\l+ estimasi_kecepatan_rata_rata() : float [override]\l+ get_tipe_armada() : str [override]\l}"
+    ];
+
+    TrukDaurUlang [
+        label="{TrukDaurUlang|- __konsumsi_liter_per_km : float\l- __ada_kompaktor : bool\l|+ set_konsumsi_liter_per_km(val: float) : void\l+ hitung_biaya_operasional(jarak, berat) : float [override]\l+ hitung_emisi_karbon(jarak, berat) : float [override]\l+ estimasi_kecepatan_rata_rata() : float [override]\l+ get_tipe_armada() : str [override]\l}"
+    ];
+
+    // Inheritance Edges for Armada
+    KendaraanListrik -> Armada [arrowhead="empty", penwidth=2.0];
+    SepedaKargo -> Armada [arrowhead="empty", penwidth=2.0];
+    TrukDaurUlang -> Armada [arrowhead="empty", penwidth=2.0];
+
+    // ==========================================
+    // PERMINTAAN LAYANAN HIERARCHY
+    // ==========================================
+
+    PermintaanLayanan [
+        fillcolor="#eff6ff",
+        color="#2563eb",
+        label="{«abstract»\nPermintaanLayanan|# _id_layanan : str\l# _nama_pengirim : str\l# _asal : str\l# _tujuan : str\l# _deskripsi_barang : str\l# _kategori_sampah : str\l# _status : str\l- __berat_muatan_kg : float\l- __armada_assigned : str\l- __biaya_akhir : float\l|+ set_berat_muatan_kg(val: float) : void\l+ set_status(val: str) : void\l«abstract» + hitung_total_tarif(jarak, biaya_dasar) : float\l«abstract» + get_instruksi_penanganan() : str\l«abstract» + get_tipe_layanan() : str\l+ to_dict() : dict\l}"
+    ];
+
+    PermintaanReguler [
+        label="{PermintaanReguler||+ hitung_total_tarif(jarak, biaya_dasar) : float [override]\l+ get_instruksi_penanganan() : str [override]\l+ get_tipe_layanan() : str [override]\l}"
+    ];
+
+    PermintaanExpress [
+        label="{PermintaanExpress|- __garansi_menit : int\l|+ hitung_total_tarif(jarak, biaya_dasar) : float [override]\l+ get_instruksi_penanganan() : str [override]\l+ get_tipe_layanan() : str [override]\l}"
+    ];
+
+    PermintaanKhususB3 [
+        label="{PermintaanKhususB3|- __tingkat_bahaya : str\l|+ hitung_total_tarif(jarak, biaya_dasar) : float [override]\l+ get_instruksi_penanganan() : str [override]\l+ get_tipe_layanan() : str [override]\l}"
+    ];
+
+    // Inheritance Edges for Layanan
+    PermintaanReguler -> PermintaanLayanan [arrowhead="empty", penwidth=2.0];
+    PermintaanExpress -> PermintaanLayanan [arrowhead="empty", penwidth=2.0];
+    PermintaanKhususB3 -> PermintaanLayanan [arrowhead="empty", penwidth=2.0];
+
+    // ==========================================
+    // OPERATOR LOGISTIK & STRUKTUR DATA
+    // ==========================================
+
+    OperatorLogistik [
+        fillcolor="#fffbeb",
+        color="#d97706",
+        label="{OperatorLogistik|# _id_operator : str\l# _nama : str\l# _nim_nip : str\l# _kontak : str\l- __rating_hijau : float\l- __total_trip : int\l- __karbon_dihemat_kg : float\l|+ catat_trip_berhasil(karbon, rating) : void\l+ to_dict() : dict\l}"
+    ];
+
+    CampusGraph [
+        fillcolor="#fdf2f8",
+        color="#db2777",
+        label="{CampusGraph|+ nodes : Dict[str, dict]\l+ adj_list : Dict[str, list]\l|+ tambah_gedung(nama, x, y, kat) : void\l+ tambah_jalur(u, v, jarak, tipe) : void\l+ dijkstra_rute_terpendek(asal, tujuan, tipe) : Tuple\l+ cek_kelayakan_jalan(tipe_jalan, tipe_armada) : bool\l}"
+    ];
+
+    KategoriLimbahTree [
+        fillcolor="#f5f3ff",
+        color="#7c3aed",
+        label="{KategoriLimbahTree|+ root : TreeNode\l|+ cari_detail_kategori(target: str) : TreeNode\l+ get_daftar_kategori_pilihan() : List[str]\l}"
+    ];
+
+    TreeNode [
+        fillcolor="#f5f3ff",
+        color="#7c3aed",
+        label="{TreeNode|+ kode : str\l+ nama : str\l+ nilai_ekonomi_per_kg : float\l+ reduksi_karbon_per_kg : float\l+ children : List[TreeNode]\l|+ tambah_anak(node: TreeNode) : TreeNode\l+ traverse_preorder() : List[str]\l+ cari_simpul(target: str) : TreeNode\l}"
+    ];
+
+    KategoriLimbahTree -> TreeNode [arrowhead="diamond", label="contains root"];
+    TreeNode -> TreeNode [arrowhead="open", label="children*", style="dashed"];
+
+    // ==========================================
+    // CONTROLLER & SERVICES
+    // ==========================================
+
+    LogisticsManager [
+        fillcolor="#f0fdf4",
+        color="#15803d",
+        label="{LogisticsManager|+ daftar_armada : List[Armada]\l+ daftar_layanan : List[PermintaanLayanan]\l+ daftar_operator : List[OperatorLogistik]\l+ graph : CampusGraph\l+ tree_kategori : KategoriLimbahTree\l|+ hitung_estimasi(*args, **kwargs) : dict [Method Overloading]\l+ jalankan_dispatch(id_layanan, id_armada, id_operator) : dict\l+ tambah_armada(armada: Armada) : void\l+ hapus_armada(id_armada: str) : bool\l+ hitung_statistik_kpi() : dict\l+ simpan_data_ke_file() : void\l+ muat_data_dari_file() : void\l}"
+    ];
+
+    // Association / Aggregation Edges from Controller
+    LogisticsManager -> Armada [arrowhead="diamond", label="1..*"];
+    LogisticsManager -> PermintaanLayanan [arrowhead="diamond", label="0..*"];
+    LogisticsManager -> OperatorLogistik [arrowhead="diamond", label="1..*"];
+    LogisticsManager -> CampusGraph [arrowhead="vee", label="uses"];
+    LogisticsManager -> KategoriLimbahTree [arrowhead="vee", label="uses"];
+
+    ReportService [
+        label="{ReportService|- manager : LogisticsManager\l|+ ekspor_layanan_ke_csv(filename) : str\l+ ekspor_armada_ke_csv(filename) : str\l+ ekspor_audit_lengkap_ke_json(filename) : str\l}"
+    ];
+
+    ReportService -> LogisticsManager [arrowhead="vee", label="aggregates"];
+
+    MainWindow [
+        fillcolor="#1e293b",
+        fontcolor="white",
+        label="{MainWindow (GUI View Orchestrator)|- manager : LogisticsManager\l- sidebar : Frame\l- views : Dict[str, Frame]\l|+ ganti_tab(tab_id: str) : void\l}"
+    ];
+
+    MainWindow -> LogisticsManager [arrowhead="vee", label="controls"];
+}
