@@ -17,6 +17,7 @@ from models.voucher import VoucherPromo
 from models.pesanan import Pesanan, PesananDineInTakeaway, PesananDelivery, PesananCustomCatering
 from models.tree_resep import ResepBahanTree
 from services.delivery_graph import DeliveryGraph
+from services.db_loader import DatabaseSQLLoader
 
 
 class BakeryManager:
@@ -27,12 +28,14 @@ class BakeryManager:
     1. Encapsulation: Mengisolasi status toko, daftar produk, antrean pesanan, dan keuangan.
     2. Polymorphism (Method Overloading): Pada metode `hitung_kalkulasi_pesanan()`.
     3. Polymorphism (Method Overriding): Pada kalkulasi harga dan lama simpan produk.
+    4. Database Integration: Memuat data riil 20 produk, 60 varian, dan 55 transaksi dari db_dapurmanis.sql.
     """
 
     def __init__(self, data_dir: str = "data"):
         self.data_dir = data_dir
         os.makedirs(self.data_dir, exist_ok=True)
         self.save_file = os.path.join(self.data_dir, "bakery_state.json")
+        self.sql_file = os.path.join(self.data_dir, "db_dapurmanis.sql")
 
         self.graph = DeliveryGraph()
         self.tree_resep = ResepBahanTree()
@@ -41,11 +44,29 @@ class BakeryManager:
         self.vouchers: List[VoucherPromo] = []
         self.riwayat_pesanan: List[Pesanan] = []
 
-        if os.path.exists(self.save_file):
+        if os.path.exists(self.sql_file):
+            self.muat_dari_sql_db()
+        elif os.path.exists(self.save_file):
             self.muat_data_dari_file()
         else:
             self.inisialisasi_data_default()
             self.simpan_data_ke_file()
+
+    def muat_dari_sql_db(self) -> None:
+        """Memuat seluruh data 20 produk, 6 voucher, dan 55 transaksi riil dari db_dapurmanis.sql."""
+        try:
+            loader = DatabaseSQLLoader(self.sql_file)
+            katalog, vouchers, pesanan = loader.load_all_data()
+            self.katalog = katalog
+            self.vouchers = vouchers
+            self.riwayat_pesanan = pesanan
+            self.simpan_data_ke_file()
+        except Exception as e:
+            print(f"Peringatan: Gagal memuat SQL, menggunakan fallback default: {e}")
+            if os.path.exists(self.save_file):
+                self.muat_data_dari_file()
+            else:
+                self.inisialisasi_data_default()
 
     def inisialisasi_data_default(self) -> None:
         """Inisialisasi katalog menu asli Dapur Manis dan voucher diskon."""
