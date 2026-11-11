@@ -1,0 +1,258 @@
+{
+  "katalog": [
+    {
+      "id_produk": "CK-01",
+      "nama_produk": "Biscoff Lotus Cheesecake",
+      "kategori": "Cake & Tart",
+      "deskripsi": "Cheesecake creamy dipadu biskuit Lotus Biscoff karamel.",
+      "gambar_file": "biscoff_cheesecake.jpg",
+      "hpp": 45000.0,
+      "margin_persen": 50.0,
+      "harga_jual": 88000.0,
+      "stok": 12,
+      "total_terjual": 0,
+      "lama_simpan_hari": 3,
+      "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
+      "diameter_cm": 18,
+      "tipe_frosting": "Biscoff Spread & Cream Cheese"
+    },
+    {
+      "id_produk": "CK-02",
+      "nama_produk": "New York Style Cheesecake",
+      "kategori": "Cake & Tart",
+      "deskripsi": "Cheesecake klasik khas New York dengan crust gurih.",
+      "gambar_file": "cheesecake_ny.jpg",
+      "hpp": 42000.0,
+      "margin_persen": 45.0,
+      "harga_jual": 88000.0,
+      "stok": 15,
+      "total_terjual": 0,
+      "lama_simpan_hari": 3,
+      "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
+      "diameter_cm": 20,
+      "tipe_frosting": "Cream Cheese Premium"
+    },
+    {
+      "id_produk": "CK-03",
+      "nama_produk": "Classic Red Velvet Tart",
+      "kategori": "Cake & Tart",
+      "deskripsi": "Sponge merah beludru berpadu keju asam manis segar.",
+      "gambar_file": "red_velvet.jpg",
+      "hpp": 40000.0,
+      "margin_persen": 45.0,
+      "harga_jual": 78000.0,
+      "stok": 10,
+      "total_terjual": 0,
+      "lama_simpan_hari": 3,
+      "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
+      "diameter_cm": 18,
+      "tipe_frosting": "Ermine & Cream Cheese"
+    },
+    {
+      "id_produk": "CK-04",
+      "nama_produk": "Italian Tiramisu Cake",
+      "kategori": "Cake & Tart",
+      "deskripsi": "Perpaduan keju mascarpone, espresso Arabika, dan ladyfinger.",
+      "gambar_file": "tiramisu.jpg",
+      "hpp": 38000.0,
+      "margin_persen": 42.0,
+      "harga_jual": 74000.0,
+      "stok": 14,
+      "total_terjual": 0,
+      "lama_simpan_hari": 3,
+      "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
+      "diameter_cm": 18,
+      "tipe_frosting": "Mascarpone & Espresso"
+    },
+    {
+      "id_produk": "PS-01",
+      "nama_produk": "Butter Croissant Prancis",
+      "kategori": "Pastry & Croissant",
+      "deskripsi": "Croissant otentik 27 lipatan mentega Elle & Vire Prancis.",
+      "gambar_file": "croissant.jpg",
+      "hpp": 14000.0,
+      "margin_persen": 40.0,
+      "harga_jual": 26000.0,
+      "stok": 25,
+      "total_terjual": 0,
+      "lama_simpan_hari": 2,
+      "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 3 menit agar kembali renyah.",
+      "layer_butter": 27,
+      "menit_hangat": 3
+    },
+    {
+      "id_produk": "PS-02",
+      "nama_produk": "Peach Danish Flaky",
+      "kategori": "Pastry & Croissant",
+      "deskripsi": "Pastry renyah dengan isian selai dan buah persik segar.",
+      "gambar_file": "peach_danish.jpg",
+      "hpp": 16000.0,
+      "margin_persen": 40.0,
+      "harga_jual": 29000.0,
+      "stok": 18,
+      "total_terjual": 0,
+      "lama_simpan_hari": 2,
+      "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 2 menit agar kembali renyah.",
+      "layer_butter": 24,
+      "menit_hangat": 2
+    },
+    {
+      "id_produk": "PS-03",
+      "nama_produk": "Warm Apple Cinnamon Pie",
+      "kategori": "Pastry & Croissant",
+      "deskripsi": "Puff pastry hangat dengan apel Malang manis berkayu manis.",
+      "gambar_file": "apple_pie.jpg",
+      "hpp": 18000.0,
+      "margin_persen": 40.0,
+      "harga_jual": 32000.0,
+      "stok": 15,
+      "total_terjual": 0,
+      "lama_simpan_hari": 2,
+      "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 3 menit agar kembali renyah.",
+      "layer_butter": 20,
+      "menit_hangat": 3
+    },
+    {
+      "id_produk": "DN-01",
+      "nama_produk": "Boston Cream Donut",
+      "kategori": "Donat Gourmet",
+      "deskripsi": "Donat lembut dengan lelehan custard vanila dan ganache cokelat.",
+      "gambar_file": "donat_boston.jpg",
+      "hpp": 8000.0,
+      "margin_persen": 38.0,
+      "harga_jual": 14500.0,
+      "stok": 30,
+      "total_terjual": 0,
+      "lama_simpan_hari": 1,
+      "instruksi_simpan": "Sangat disarankan dikonsumsi di hari yang sama. Simpan di wadah tertutup pada suhu ruang sejuk.",
+      "glaze": "Dark Chocolate Ganache",
+      "filling": "Vanilla Custard Vla"
+    },
+    {
+      "id_produk": "DN-02",
+      "nama_produk": "Cinnamon Sugar Ring",
+      "kategori": "Donat Gourmet",
+      "deskripsi": "Donat klasik tabur kayu manis aromatik khas bakery.",
+      "gambar_file": "donat_cinnamon.jpg",
+      "hpp": 6500.0,
+      "margin_persen": 35.0,
+      "harga_jual": 10500.0,
+      "stok": 35,
+      "total_terjual": 0,
+      "lama_simpan_hari": 1,
+      "instruksi_simpan": "Sangat disarankan dikonsumsi di hari yang sama. Simpan di wadah tertutup pada suhu ruang sejuk.",
+      "glaze": "Cinnamon Spice Sugar",
+      "filling": "Tanpa Isian"
+    },
+    {
+      "id_produk": "DN-03",
+      "nama_produk": "Pastel Rainbow Donut",
+      "kategori": "Donat Gourmet",
+      "deskripsi": "Donat warna-warni ceria dengan isian selai stroberi manis.",
+      "gambar_file": "donat_pastel.jpg",
+      "hpp": 7500.0,
+      "margin_persen": 38.0,
+      "harga_jual": 14000.0,
+      "stok": 25,
+      "total_terjual": 0,
+      "lama_simpan_hari": 1,
+      "instruksi_simpan": "Sangat disarankan dikonsumsi di hari yang sama. Simpan di wadah tertutup pada suhu ruang sejuk.",
+      "glaze": "White Glaze & Sprinkles",
+      "filling": "Strawberry Jam"
+    }
+  ],
+  "vouchers": [
+    {
+      "kode": "MANISBARU",
+      "nama_promo": "Diskon 15% Pelanggan Baru",
+      "tipe": "persen",
+      "nilai": 15.0,
+      "min_belanja": 0.0,
+      "kategori_khusus": "Semua"
+    },
+    {
+      "kode": "PAGIMANIS",
+      "nama_promo": "Hemat Rp 15.000 Pastry Lover",
+      "tipe": "potongan_tetap",
+      "nilai": 15000.0,
+      "min_belanja": 35000.0,
+      "kategori_khusus": "Pastry & Croissant"
+    },
+    {
+      "kode": "ULTAHMANIS",
+      "nama_promo": "Diskon Spesial Cake 20%",
+      "tipe": "persen",
+      "nilai": 20.0,
+      "min_belanja": 60000.0,
+      "kategori_khusus": "Cake & Tart"
+    },
+    {
+      "kode": "DONUT75",
+      "nama_promo": "Paket Manis Hemat Rp 10.000",
+      "tipe": "potongan_tetap",
+      "nilai": 10000.0,
+      "min_belanja": 30000.0,
+      "kategori_khusus": "Donat Gourmet"
+    },
+    {
+      "kode": "FREEONGKIR",
+      "nama_promo": "Gratis Ongkir Kurir Toko",
+      "tipe": "gratis_ongkir",
+      "nilai": 100.0,
+      "min_belanja": 50000.0,
+      "kategori_khusus": "Semua"
+    }
+  ],
+  "pesanan": [
+    {
+      "id_pesanan": "ORD-101",
+      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "nama_pelanggan": "Dilla Angelina Damiri",
+      "kontak_wa": "081234567095",
+      "metode_bayar": "QRIS",
+      "status_proses": "Selesai",
+      "waktu_dibuat": "2026-11-11 15:58:37",
+      "subtotal": 75000.0,
+      "diskon_voucher": 11250.0,
+      "kode_voucher": "MANISBARU",
+      "ongkir": 0.0,
+      "biaya_layanan": 2000.0,
+      "total_akhir": 65750.0,
+      "items": [
+        {
+          "id_produk": "CK-01",
+          "nama": "Biscoff Lotus Cheesecake",
+          "kategori": "Cake & Tart",
+          "harga": 75000.0,
+          "qty": 1,
+          "subtotal": 75000.0
+        }
+      ]
+    },
+    {
+      "id_pesanan": "ORD-102",
+      "tipe_pesanan": "Pesan Antar (Delivery)",
+      "nama_pelanggan": "Rafael Maulana",
+      "kontak_wa": "081234567111",
+      "metode_bayar": "QRIS",
+      "status_proses": "Sedang Dipanggang",
+      "waktu_dibuat": "2026-11-11 15:58:37",
+      "subtotal": 52000.0,
+      "diskon_voucher": 0.0,
+      "kode_voucher": "-",
+      "ongkir": 2000.0,
+      "biaya_layanan": 3000.0,
+      "total_akhir": 57000.0,
+      "items": [
+        {
+          "id_produk": "PS-01",
+          "nama": "Butter Croissant Prancis",
+          "kategori": "Pastry & Croissant",
+          "harga": 26000.0,
+          "qty": 2,
+          "subtotal": 52000.0
+        }
+      ]
+    }
+  ]
+}
