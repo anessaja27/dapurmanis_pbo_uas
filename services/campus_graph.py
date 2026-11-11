@@ -144,3 +144,4 @@ class CampusGraph:
             return self.dijkstra_rute_terpendek(asal, tujuan, "Semua")
 
         return ([], 0.0)
+

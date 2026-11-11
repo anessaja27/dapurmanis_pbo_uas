@@ -99,3 +99,4 @@ class SepedaKargo(Armada):
             "insentif_gowes_per_km": self.__insentif_gowes_per_km
         })
         return data
+

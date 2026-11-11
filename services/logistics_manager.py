@@ -374,3 +374,4 @@ class LogisticsManager:
         except Exception as e:
             # Fallback jika file rusak
             self.inisialisasi_data_awal()
+

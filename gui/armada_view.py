@@ -257,3 +257,4 @@ class ArmadaView(tk.Frame):
         btn_simpan = tk.Button(dialog, text="Simpan Armada", bg=theme.PRIMARY, fg="white",
                                font=(theme.FONT_FAMILY, 9, "bold"), relief="flat", padx=16, pady=8, command=simpan)
         btn_simpan.pack(pady=15)
+

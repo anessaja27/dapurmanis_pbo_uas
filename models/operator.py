@@ -80,3 +80,4 @@ class OperatorLogistik:
             "total_trip": self.__total_trip,
             "karbon_dihemat_kg": round(self.__karbon_dihemat_kg, 2)
         }
+

@@ -88,3 +88,4 @@ def terapkan_style(root: tk.Tk) -> None:
         "Primary.TButton",
         background=[("active", PRIMARY_DARK), ("disabled", "#cbd5e1")]
     )
+

@@ -120,3 +120,4 @@ class KendaraanListrik(Armada):
             "konsumsi_kwh_per_km": self.__konsumsi_kwh_per_km
         })
         return data
+

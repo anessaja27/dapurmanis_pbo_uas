@@ -99,3 +99,4 @@ class TrukDaurUlang(Armada):
             "ada_kompaktor": self.__ada_kompaktor
         })
         return data
+

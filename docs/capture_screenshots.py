@@ -59,3 +59,4 @@ def capture_all_tabs():
 
 if __name__ == "__main__":
     capture_all_tabs()
+

@@ -190,3 +190,4 @@ class AnalyticsView(tk.Frame):
 
         self.chart_canvas.create_rectangle(w - 140, 25, w - 130, 35, fill=theme.PRIMARY, outline="")
         self.chart_canvas.create_text(w - 85, 30, text="Emisi Dihemat (kg)", font=(theme.FONT_FAMILY, 7), fill=theme.TEXT_MUTED)
+

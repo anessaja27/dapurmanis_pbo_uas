@@ -223,3 +223,4 @@ class Armada(ABC):
             "waktu_dibuat": self._waktu_dibuat,
             "riwayat_perjalanan": self.__riwayat_perjalanan
         }
+

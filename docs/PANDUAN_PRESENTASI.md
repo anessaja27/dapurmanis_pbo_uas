@@ -112,3 +112,4 @@
 - [x] Jalankan unit test sebelum demo: `python -m unittest tests/test_oop_principles.py` (Pastikan output: `Ran 10 tests ... OK`).
 - [x] Siapkan file PDF laporan di folder: `docs/Laporan_UAS_PBO_EcoLogix.pdf`.
 - [x] Jalankan aplikasi dengan perintah: `python app.py`.
+

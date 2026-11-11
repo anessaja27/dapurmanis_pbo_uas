@@ -205,3 +205,4 @@ class PermintaanKhususB3(PermintaanLayanan):
 
     def get_tipe_layanan(self) -> str:
         return "Khusus B3 / E-Waste"
+

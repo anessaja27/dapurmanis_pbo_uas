@@ -185,3 +185,4 @@ class MainWindow(tk.Tk):
             target_view.perbarui_dropdown_armada_operator()
         elif hasattr(target_view, "perbarui_leaderboard"):
             target_view.perbarui_leaderboard()
+

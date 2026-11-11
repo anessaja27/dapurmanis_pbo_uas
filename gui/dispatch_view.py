@@ -431,3 +431,4 @@ class DispatchView(tk.Frame):
                 self.after(35, animasikan, segmen_idx + 1, 0)
 
         animasikan(0, 0)
+

@@ -187,3 +187,4 @@ class DashboardView(tk.Frame):
             messagebox.showinfo("Ekspor Berhasil", f"Laporan Audit Lengkap berhasil disimpan di:\n{path_file}")
         except Exception as e:
             messagebox.showerror("Error Ekspor", f"Gagal mengekspor JSON: {str(e)}")
+

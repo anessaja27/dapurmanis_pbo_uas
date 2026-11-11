@@ -125,3 +125,4 @@ class KategoriLimbahTree:
         if not hasil:
             hasil = self.root.cari_simpul(nama_atau_kode.strip())
         return hasil
+

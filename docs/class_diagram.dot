@@ -140,3 +140,4 @@ digraph EcoLogixUML {
 
     MainWindow -> LogisticsManager [arrowhead="vee", label="controls"];
 }
+
