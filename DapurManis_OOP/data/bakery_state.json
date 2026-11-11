@@ -89,8 +89,8 @@
       "hpp": 16000.0,
       "margin_persen": 40.0,
       "harga_jual": 29000.0,
-      "stok": 18,
-      "total_terjual": 0,
+      "stok": 17,
+      "total_terjual": 1,
       "lama_simpan_hari": 2,
       "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 2 menit agar kembali renyah.",
       "layer_butter": 24,
@@ -153,8 +153,8 @@
       "hpp": 7500.0,
       "margin_persen": 38.0,
       "harga_jual": 14000.0,
-      "stok": 25,
-      "total_terjual": 0,
+      "stok": 24,
+      "total_terjual": 1,
       "lama_simpan_hari": 1,
       "instruksi_simpan": "Sangat disarankan dikonsumsi di hari yang sama. Simpan di wadah tertutup pada suhu ruang sejuk.",
       "glaze": "White Glaze & Sprinkles",
@@ -211,7 +211,7 @@
       "kontak_wa": "081234567095",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
-      "waktu_dibuat": "2026-11-11 15:58:37",
+      "waktu_dibuat": "2026-11-11 16:11:04",
       "subtotal": 75000.0,
       "diskon_voucher": 11250.0,
       "kode_voucher": "MANISBARU",
@@ -236,13 +236,13 @@
       "kontak_wa": "081234567111",
       "metode_bayar": "QRIS",
       "status_proses": "Sedang Dipanggang",
-      "waktu_dibuat": "2026-11-11 15:58:37",
+      "waktu_dibuat": "2026-11-11 16:11:04",
       "subtotal": 52000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
-      "ongkir": 2000.0,
+      "ongkir": 5000.0,
       "biaya_layanan": 3000.0,
-      "total_akhir": 57000.0,
+      "total_akhir": 60000.0,
       "items": [
         {
           "id_produk": "PS-01",
@@ -251,6 +251,39 @@
           "harga": 26000.0,
           "qty": 2,
           "subtotal": 52000.0
+        }
+      ]
+    },
+    {
+      "id_pesanan": "ORD-103",
+      "tipe_pesanan": "Pesan Antar (Delivery)",
+      "nama_pelanggan": "Agus Syahputra",
+      "kontak_wa": "081359467083",
+      "metode_bayar": "QRIS Instan",
+      "status_proses": "Selesai",
+      "waktu_dibuat": "2026-11-11 16:14:50",
+      "subtotal": 43000.0,
+      "diskon_voucher": 6450.0,
+      "kode_voucher": "MANISBARU",
+      "ongkir": 6250.0,
+      "biaya_layanan": 3000.0,
+      "total_akhir": 45800.0,
+      "items": [
+        {
+          "id_produk": "DN-03",
+          "nama": "Pastel Rainbow Donut",
+          "kategori": "Donat Gourmet",
+          "harga": 14000.0,
+          "qty": 1,
+          "subtotal": 14000.0
+        },
+        {
+          "id_produk": "PS-02",
+          "nama": "Peach Danish Flaky",
+          "kategori": "Pastry & Croissant",
+          "harga": 29000.0,
+          "qty": 1,
+          "subtotal": 29000.0
         }
       ]
     }

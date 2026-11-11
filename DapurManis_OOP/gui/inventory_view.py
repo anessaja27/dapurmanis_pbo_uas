@@ -210,3 +210,4 @@ class InventoryView(tk.Frame):
         btn_save = tk.Button(dialog, text="Simpan Produk", bg=theme.PRIMARY, fg="white",
                              font=(theme.FONT_FAMILY, 9, "bold"), relief="flat", padx=14, pady=6, command=simpan)
         btn_save.pack(pady=12)
+

@@ -6,3 +6,4 @@ echo ===========================================================================
 python -m unittest tests/test_dapurmanis_oop.py
 echo.
 pause
+

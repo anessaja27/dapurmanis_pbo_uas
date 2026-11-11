@@ -78,3 +78,4 @@ class VoucherPromo:
             "min_belanja": self.__min_belanja,
             "kategori_khusus": self._kategori_khusus
         }
+

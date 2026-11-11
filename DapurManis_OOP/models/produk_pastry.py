@@ -64,3 +64,4 @@ class PastryCroissant(ProdukBakery):
             "menit_hangat": self.__menit_hangat
         })
         return data
+

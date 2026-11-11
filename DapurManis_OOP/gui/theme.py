@@ -62,3 +62,4 @@ def terapkan_style(root: tk.Tk) -> None:
 
     style.configure("TCombobox", padding=4, relief="flat", font=(FONT_FAMILY, 9))
     style.configure("TEntry", padding=4, relief="flat", font=(FONT_FAMILY, 9))
+

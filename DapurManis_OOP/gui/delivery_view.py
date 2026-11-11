@@ -243,3 +243,4 @@ class DeliveryView(tk.Frame):
                 self.after(35, langkah, seg + 1, 0)
 
         langkah(0, 0)
+

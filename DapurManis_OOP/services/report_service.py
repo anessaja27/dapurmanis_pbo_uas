@@ -71,3 +71,4 @@ class ReportService:
             json.dump(data, f, indent=2, ensure_ascii=False)
 
         return filepath
+

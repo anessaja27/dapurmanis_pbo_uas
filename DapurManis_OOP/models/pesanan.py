@@ -174,3 +174,4 @@ class PesananCustomCatering(Pesanan):
 
     def get_tipe_pesanan(self) -> str:
         return "Custom Event / Katering"
+

@@ -151,3 +151,4 @@ class FinanceView(tk.Frame):
             messagebox.showinfo("Ekspor Sukses", f"Audit JSON berhasil disimpan di:\n{fp}")
         except Exception as e:
             messagebox.showerror("Error", str(e))
+

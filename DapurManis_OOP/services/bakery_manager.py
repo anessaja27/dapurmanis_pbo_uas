@@ -265,3 +265,4 @@ class BakeryManager:
 
         except Exception:
             self.inisialisasi_data_default()
+

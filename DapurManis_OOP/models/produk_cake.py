@@ -71,3 +71,4 @@ class CakeTart(ProdukBakery):
             "tipe_frosting": self.__tipe_frosting
         })
         return data
+

@@ -171,3 +171,4 @@ class ProdukBakery(ABC):
             "lama_simpan_hari": self.hitung_lama_simpan_hari(),
             "instruksi_simpan": self.get_instruksi_penyimpanan()
         }
+

@@ -40,3 +40,4 @@
 > 3. ***Tab Rute Kurir (Dijkstra):*** *Peta graf Surabaya menampilkan titik toko di Ketintang ke alamat pembeli. Jalur terpendek menyala tebal, dan tombol simulasi menggerakkan motor kurir secara real-time.*
 > 4. ***Tab Stok & Tree:*** *Menampilkan pengelolaan stok fisik dan pohon taksonomi resep.*
 > 5. ***Tab Keuangan & Ekspor:*** *Grafik penjualan dan tombol satu-klik ekspor ke format CSV dan JSON."*
+

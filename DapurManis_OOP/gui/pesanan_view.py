@@ -132,3 +132,4 @@ class PesananView(tk.Frame):
         self.manager.ubah_status_pesanan(id_order, status_baru)
         self.perbarui_tabel_pesanan()
         messagebox.showinfo("Status Diperbarui", f"Status pesanan {id_order} berhasil diubah menjadi: '{status_baru}'")
+

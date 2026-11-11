@@ -318,3 +318,4 @@ class PosView(tk.Frame):
 
         except ValueError as ve:
             messagebox.showerror("Gagal Checkout", str(ve))
+

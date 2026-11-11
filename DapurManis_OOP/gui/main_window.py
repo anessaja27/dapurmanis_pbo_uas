@@ -185,3 +185,4 @@ class MainWindow(tk.Tk):
             view.perbarui_kpi()
         elif hasattr(view, "perbarui_katalog_tabel"):
             view.perbarui_katalog_tabel()
+

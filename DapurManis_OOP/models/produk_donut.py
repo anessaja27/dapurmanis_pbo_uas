@@ -62,3 +62,4 @@ class DonatGourmet(ProdukBakery):
             "filling": self.__filling
         })
         return data
+
