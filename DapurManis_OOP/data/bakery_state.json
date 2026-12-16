@@ -1,4 +1,13 @@
 {
+  "toko_config": {
+    "nama_toko": "Dapur Manis Bakery & Patisserie",
+    "alamat_toko": "Jl. Cempaka Manis No. 45, Surabaya",
+    "latitude": -7.3114,
+    "longitude": 112.7289,
+    "ongkir_dasar": 5000.0,
+    "jarak_dasar_km": 2.0,
+    "tarif_per_km": 2500.0
+  },
   "katalog": [
     {
       "id_produk": "DM-01",
@@ -9,11 +18,43 @@
       "hpp": 18000.0,
       "margin_persen": 55.6,
       "harga_jual": 48000.0,
-      "stok": 35,
+      "stok": 70,
       "total_terjual": 0,
       "lama_simpan_hari": 3,
       "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
-      "diameter_cm": 18,
+      "varian_porsi": [
+        {
+          "id_varian": 1,
+          "kode_porsi": "slice",
+          "nama_porsi": "Per Slice / Potong",
+          "keterangan_porsi": "Camilan santai (1 porsi)",
+          "icon_porsi": "🍰",
+          "harga_modal": 18000.0,
+          "harga_jual": 28000.0,
+          "stok": 35
+        },
+        {
+          "id_varian": 2,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi / Half Tart (12 cm)",
+          "keterangan_porsi": "Cocok untuk 2-3 orang",
+          "icon_porsi": "🎂",
+          "harga_modal": 45000.0,
+          "harga_jual": 68000.0,
+          "stok": 20
+        },
+        {
+          "id_varian": 3,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart (20 cm)",
+          "keterangan_porsi": "Tart utuh spesial perayaan",
+          "icon_porsi": "🎂",
+          "harga_modal": 85000.0,
+          "harga_jual": 130000.0,
+          "stok": 15
+        }
+      ],
+      "diameter_cm": 20,
       "tipe_frosting": "Buttercream & Fresh Cream"
     },
     {
@@ -25,11 +66,43 @@
       "hpp": 12000.0,
       "margin_persen": 66.7,
       "harga_jual": 40000.0,
-      "stok": 40,
+      "stok": 80,
       "total_terjual": 0,
       "lama_simpan_hari": 3,
       "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
-      "diameter_cm": 18,
+      "varian_porsi": [
+        {
+          "id_varian": 4,
+          "kode_porsi": "slice",
+          "nama_porsi": "Per Slice / Potong",
+          "keterangan_porsi": "Potongan tebal brownies fudgy",
+          "icon_porsi": "🍫",
+          "harga_modal": 12000.0,
+          "harga_jual": 20000.0,
+          "stok": 40
+        },
+        {
+          "id_varian": 5,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Loyang (Box 6 pcs)",
+          "keterangan_porsi": "Porsi sedang keluarga",
+          "icon_porsi": "📦",
+          "harga_modal": 30000.0,
+          "harga_jual": 48000.0,
+          "stok": 25
+        },
+        {
+          "id_varian": 6,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart (12 pcs)",
+          "keterangan_porsi": "Loyang penuh lengkap kotak tart",
+          "icon_porsi": "🎂",
+          "harga_modal": 58000.0,
+          "harga_jual": 90000.0,
+          "stok": 15
+        }
+      ],
+      "diameter_cm": 20,
       "tipe_frosting": "Buttercream & Fresh Cream"
     },
     {
@@ -41,11 +114,43 @@
       "hpp": 15000.0,
       "margin_persen": 66.7,
       "harga_jual": 45000.0,
-      "stok": 40,
+      "stok": 72,
       "total_terjual": 0,
       "lama_simpan_hari": 3,
       "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
-      "diameter_cm": 18,
+      "varian_porsi": [
+        {
+          "id_varian": 7,
+          "kode_porsi": "slice",
+          "nama_porsi": "1 Pcs Satuan",
+          "keterangan_porsi": "Cupcake personal manis",
+          "icon_porsi": "🧁",
+          "harga_modal": 15000.0,
+          "harga_jual": 25000.0,
+          "stok": 40
+        },
+        {
+          "id_varian": 8,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi (Box 6 pcs)",
+          "keterangan_porsi": "Paket box isi 6 cupcake",
+          "icon_porsi": "📦",
+          "harga_modal": 42000.0,
+          "harga_jual": 65000.0,
+          "stok": 20
+        },
+        {
+          "id_varian": 9,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart (12 pcs)",
+          "keterangan_porsi": "Kotak hampers tart isi 12 pcs",
+          "icon_porsi": "🎂",
+          "harga_modal": 78000.0,
+          "harga_jual": 120000.0,
+          "stok": 12
+        }
+      ],
+      "diameter_cm": 20,
       "tipe_frosting": "Buttercream & Fresh Cream"
     },
     {
@@ -57,26 +162,90 @@
       "hpp": 21000.0,
       "margin_persen": 52.4,
       "harga_jual": 52000.0,
-      "stok": 30,
+      "stok": 58,
       "total_terjual": 0,
       "lama_simpan_hari": 3,
       "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
-      "diameter_cm": 18,
+      "varian_porsi": [
+        {
+          "id_varian": 10,
+          "kode_porsi": "slice",
+          "nama_porsi": "Per Slice / Potong",
+          "keterangan_porsi": "1 potong cheesecake lembut",
+          "icon_porsi": "🍰",
+          "harga_modal": 21000.0,
+          "harga_jual": 32000.0,
+          "stok": 30
+        },
+        {
+          "id_varian": 11,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi / Half Tart (12 cm)",
+          "keterangan_porsi": "Cocok untuk 2-3 orang",
+          "icon_porsi": "🎂",
+          "harga_modal": 50000.0,
+          "harga_jual": 78000.0,
+          "stok": 18
+        },
+        {
+          "id_varian": 12,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart (20 cm)",
+          "keterangan_porsi": "Cheesecake bulat utuh 1 kotak",
+          "icon_porsi": "🎂",
+          "harga_modal": 95000.0,
+          "harga_jual": 145000.0,
+          "stok": 10
+        }
+      ],
+      "diameter_cm": 20,
       "tipe_frosting": "Buttercream & Fresh Cream"
     },
     {
       "id_produk": "DM-05",
       "nama_produk": "Pastel Glazed Donuts",
-      "kategori": "Donat Gourmet",
+      "kategori": "Donat Empuk",
       "deskripsi": "Donat empuk bertekstur fluffy dengan lelehan gula glaze aneka warna pastel yang menggemaskan.",
       "gambar_file": "donat_pastel.jpg",
       "hpp": 9000.0,
       "margin_persen": 66.7,
       "harga_jual": 18500.0,
-      "stok": 50,
+      "stok": 100,
       "total_terjual": 0,
       "lama_simpan_hari": 1,
       "instruksi_simpan": "Sangat disarankan dikonsumsi di hari yang sama. Simpan di wadah tertutup pada suhu ruang sejuk.",
+      "varian_porsi": [
+        {
+          "id_varian": 13,
+          "kode_porsi": "slice",
+          "nama_porsi": "1 Pcs Satuan",
+          "keterangan_porsi": "Donat glaze pastel personal",
+          "icon_porsi": "🍩",
+          "harga_modal": 9000.0,
+          "harga_jual": 15000.0,
+          "stok": 50
+        },
+        {
+          "id_varian": 14,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi / 1/2 Lusin (Box 6 pcs)",
+          "keterangan_porsi": "Pilihan 6 rasa donat pastel",
+          "icon_porsi": "📦",
+          "harga_modal": 26000.0,
+          "harga_jual": 42000.0,
+          "stok": 30
+        },
+        {
+          "id_varian": 15,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Lusin (1 Kotak Box Tart)",
+          "keterangan_porsi": "12 pcs lengkap box tart perayaan",
+          "icon_porsi": "🎁",
+          "harga_modal": 48000.0,
+          "harga_jual": 78000.0,
+          "stok": 20
+        }
+      ],
       "glaze": "Glaze Pastel Lumer",
       "filling": "Vla Custard"
     },
@@ -89,26 +258,90 @@
       "hpp": 14000.0,
       "margin_persen": 57.1,
       "harga_jual": 42000.0,
-      "stok": 35,
+      "stok": 71,
       "total_terjual": 0,
       "lama_simpan_hari": 3,
       "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
-      "diameter_cm": 18,
+      "varian_porsi": [
+        {
+          "id_varian": 16,
+          "kode_porsi": "slice",
+          "nama_porsi": "Per Slice / Potong",
+          "keterangan_porsi": "1 slice bolu gulung matcha",
+          "icon_porsi": "🍰",
+          "harga_modal": 14000.0,
+          "harga_jual": 22000.0,
+          "stok": 35
+        },
+        {
+          "id_varian": 17,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Roll (Bolu 1/2 Porsi)",
+          "keterangan_porsi": "Cocok untuk santap berdua",
+          "icon_porsi": "🎂",
+          "harga_modal": 34000.0,
+          "harga_jual": 52000.0,
+          "stok": 22
+        },
+        {
+          "id_varian": 18,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Roll Utuh / 1 Kotak Tart Panjang",
+          "keterangan_porsi": "Roll cake utuh 1 kotak tart",
+          "icon_porsi": "🎂",
+          "harga_modal": 64000.0,
+          "harga_jual": 98000.0,
+          "stok": 14
+        }
+      ],
+      "diameter_cm": 20,
       "tipe_frosting": "Buttercream & Fresh Cream"
     },
     {
       "id_produk": "DM-07",
       "nama_produk": "Golden Butter Croissant",
-      "kategori": "Pastry & Croissant",
+      "kategori": "Artisan Pastry",
       "deskripsi": "Croissant berlapis renyah di luar, empuk beraroma butter Prancis premium di dalam.",
       "gambar_file": "croissant.jpg",
       "hpp": 18000.0,
       "margin_persen": 55.6,
       "harga_jual": 35000.0,
-      "stok": 45,
+      "stok": 85,
       "total_terjual": 0,
       "lama_simpan_hari": 2,
       "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 3 menit agar kembali renyah.",
+      "varian_porsi": [
+        {
+          "id_varian": 19,
+          "kode_porsi": "slice",
+          "nama_porsi": "1 Pcs Satuan",
+          "keterangan_porsi": "Croissant renyah personal",
+          "icon_porsi": "🥐",
+          "harga_modal": 18000.0,
+          "harga_jual": 28000.0,
+          "stok": 45
+        },
+        {
+          "id_varian": 20,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi (Pack Isi 3 Pcs)",
+          "keterangan_porsi": "Pas untuk sarapan keluarga",
+          "icon_porsi": "📦",
+          "harga_modal": 48000.0,
+          "harga_jual": 75000.0,
+          "stok": 25
+        },
+        {
+          "id_varian": 21,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Hampers (6 Pcs)",
+          "keterangan_porsi": "Box hampers tart croissant",
+          "icon_porsi": "🎁",
+          "harga_modal": 90000.0,
+          "harga_jual": 140000.0,
+          "stok": 15
+        }
+      ],
       "layer_butter": 27,
       "menit_hangat": 3
     },
@@ -121,58 +354,186 @@
       "hpp": 22000.0,
       "margin_persen": 59.1,
       "harga_jual": 55000.0,
-      "stok": 30,
+      "stok": 58,
       "total_terjual": 0,
       "lama_simpan_hari": 3,
       "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
-      "diameter_cm": 18,
+      "varian_porsi": [
+        {
+          "id_varian": 22,
+          "kode_porsi": "slice",
+          "nama_porsi": "Per Slice / Potong",
+          "keterangan_porsi": "1 iris tart red velvet mewah",
+          "icon_porsi": "🍰",
+          "harga_modal": 22000.0,
+          "harga_jual": 35000.0,
+          "stok": 30
+        },
+        {
+          "id_varian": 23,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi / Half Tart (12 cm)",
+          "keterangan_porsi": "Cocok untuk 2-3 orang",
+          "icon_porsi": "🎂",
+          "harga_modal": 55000.0,
+          "harga_jual": 85000.0,
+          "stok": 18
+        },
+        {
+          "id_varian": 24,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart (20 cm)",
+          "keterangan_porsi": "Tart utuh spesial perayaan megah",
+          "icon_porsi": "🎂",
+          "harga_modal": 105000.0,
+          "harga_jual": 160000.0,
+          "stok": 10
+        }
+      ],
+      "diameter_cm": 20,
       "tipe_frosting": "Buttercream & Fresh Cream"
     },
     {
       "id_produk": "DM-09",
       "nama_produk": "Parisian Chocolate Eclair",
-      "kategori": "Pastry & Croissant",
+      "kategori": "Artisan Pastry",
       "deskripsi": "Choux pastry panjang dengan isian custard vanila lezat dan topping cokelat ganache mengkilap.",
       "gambar_file": "eclair.jpg",
       "hpp": 20000.0,
       "margin_persen": 60.0,
       "harga_jual": 38000.0,
-      "stok": 35,
+      "stok": 67,
       "total_terjual": 0,
       "lama_simpan_hari": 2,
       "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 3 menit agar kembali renyah.",
+      "varian_porsi": [
+        {
+          "id_varian": 25,
+          "kode_porsi": "slice",
+          "nama_porsi": "1 Pcs Satuan",
+          "keterangan_porsi": "Eclair cokelat ganache personal",
+          "icon_porsi": "🥖",
+          "harga_modal": 20000.0,
+          "harga_jual": 32000.0,
+          "stok": 35
+        },
+        {
+          "id_varian": 26,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi (Pack Isi 3 Pcs)",
+          "keterangan_porsi": "Paket bertiga santai",
+          "icon_porsi": "📦",
+          "harga_modal": 56000.0,
+          "harga_jual": 88000.0,
+          "stok": 20
+        },
+        {
+          "id_varian": 27,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Hampers (6 Pcs)",
+          "keterangan_porsi": "Kotak hampers tart eclair",
+          "icon_porsi": "🎁",
+          "harga_modal": 108000.0,
+          "harga_jual": 165000.0,
+          "stok": 12
+        }
+      ],
       "layer_butter": 27,
       "menit_hangat": 3
     },
     {
       "id_produk": "DM-10",
       "nama_produk": "Cinnamon Sugar Ring Donut",
-      "kategori": "Donat Gourmet",
+      "kategori": "Donat Empuk",
       "deskripsi": "Donat kentang tradisional empuk berbalut gula pasir halus dan bubuk kayu manis wangi.",
       "gambar_file": "donat_cinnamon.jpg",
       "hpp": 8000.0,
       "margin_persen": 75.0,
       "harga_jual": 17500.0,
-      "stok": 55,
+      "stok": 105,
       "total_terjual": 0,
       "lama_simpan_hari": 1,
       "instruksi_simpan": "Sangat disarankan dikonsumsi di hari yang sama. Simpan di wadah tertutup pada suhu ruang sejuk.",
+      "varian_porsi": [
+        {
+          "id_varian": 28,
+          "kode_porsi": "slice",
+          "nama_porsi": "1 Pcs Satuan",
+          "keterangan_porsi": "Donat kayu manis personal",
+          "icon_porsi": "🍩",
+          "harga_modal": 8000.0,
+          "harga_jual": 14000.0,
+          "stok": 55
+        },
+        {
+          "id_varian": 29,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi / 1/2 Lusin (Box 6 pcs)",
+          "keterangan_porsi": "Paket box isi 6 donat",
+          "icon_porsi": "📦",
+          "harga_modal": 24000.0,
+          "harga_jual": 39000.0,
+          "stok": 30
+        },
+        {
+          "id_varian": 30,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Lusin (1 Kotak Box Tart)",
+          "keterangan_porsi": "12 pcs dalam box tart pesta",
+          "icon_porsi": "🎁",
+          "harga_modal": 45000.0,
+          "harga_jual": 72000.0,
+          "stok": 20
+        }
+      ],
       "glaze": "Glaze Pastel Lumer",
       "filling": "Vla Custard"
     },
     {
       "id_produk": "DM-11",
       "nama_produk": "Blueberry Crumble Muffin",
-      "kategori": "Pastry & Croissant",
+      "kategori": "Artisan Pastry",
       "deskripsi": "Muffin lembut berisi selai dan buah blueberry segar dengan topping crumble renyah gurih.",
       "gambar_file": "muffin.jpg",
       "hpp": 16000.0,
       "margin_persen": 62.5,
       "harga_jual": 32000.0,
-      "stok": 40,
+      "stok": 76,
       "total_terjual": 0,
       "lama_simpan_hari": 2,
       "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 3 menit agar kembali renyah.",
+      "varian_porsi": [
+        {
+          "id_varian": 31,
+          "kode_porsi": "slice",
+          "nama_porsi": "1 Pcs Satuan",
+          "keterangan_porsi": "Muffin crumble blueberry hangat",
+          "icon_porsi": "🧁",
+          "harga_modal": 16000.0,
+          "harga_jual": 26000.0,
+          "stok": 40
+        },
+        {
+          "id_varian": 32,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi (Pack Isi 3 Pcs)",
+          "keterangan_porsi": "Paket bertiga lezat",
+          "icon_porsi": "📦",
+          "harga_modal": 46000.0,
+          "harga_jual": 72000.0,
+          "stok": 22
+        },
+        {
+          "id_varian": 33,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Hampers (6 Pcs)",
+          "keterangan_porsi": "Kotak hampers tart muffin",
+          "icon_porsi": "🎁",
+          "harga_modal": 88000.0,
+          "harga_jual": 138000.0,
+          "stok": 14
+        }
+      ],
       "layer_butter": 27,
       "menit_hangat": 3
     },
@@ -185,11 +546,43 @@
       "hpp": 19000.0,
       "margin_persen": 57.9,
       "harga_jual": 50000.0,
-      "stok": 35,
+      "stok": 67,
       "total_terjual": 0,
       "lama_simpan_hari": 3,
       "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
-      "diameter_cm": 18,
+      "varian_porsi": [
+        {
+          "id_varian": 34,
+          "kode_porsi": "slice",
+          "nama_porsi": "Per Slice / Cup",
+          "keterangan_porsi": "1 cup/slice tiramisu autentik",
+          "icon_porsi": "🍰",
+          "harga_modal": 19000.0,
+          "harga_jual": 30000.0,
+          "stok": 35
+        },
+        {
+          "id_varian": 35,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi / Box Sedang",
+          "keterangan_porsi": "Porsi share berdua/bertiga",
+          "icon_porsi": "🎂",
+          "harga_modal": 38000.0,
+          "harga_jual": 60000.0,
+          "stok": 20
+        },
+        {
+          "id_varian": 36,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart (20 cm)",
+          "keterangan_porsi": "Tiramisu utuh 1 kotak tart ultah",
+          "icon_porsi": "🎂",
+          "harga_modal": 75000.0,
+          "harga_jual": 115000.0,
+          "stok": 12
+        }
+      ],
+      "diameter_cm": 20,
       "tipe_frosting": "Buttercream & Fresh Cream"
     },
     {
@@ -201,60 +594,188 @@
       "hpp": 15000.0,
       "margin_persen": 66.7,
       "harga_jual": 45000.0,
-      "stok": 40,
+      "stok": 77,
       "total_terjual": 0,
       "lama_simpan_hari": 3,
       "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
-      "diameter_cm": 18,
+      "varian_porsi": [
+        {
+          "id_varian": 37,
+          "kode_porsi": "slice",
+          "nama_porsi": "1 Pcs Satuan",
+          "keterangan_porsi": "Kue molten lava hangat",
+          "icon_porsi": "🍫",
+          "harga_modal": 15000.0,
+          "harga_jual": 25000.0,
+          "stok": 40
+        },
+        {
+          "id_varian": 38,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi (Box Isi 3 Pcs)",
+          "keterangan_porsi": "Paket bertiga sensasi leleh",
+          "icon_porsi": "📦",
+          "harga_modal": 43000.0,
+          "harga_jual": 68000.0,
+          "stok": 22
+        },
+        {
+          "id_varian": 39,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart Party (6 Pcs)",
+          "keterangan_porsi": "Box hampers tart lava cake",
+          "icon_porsi": "🎂",
+          "harga_modal": 82000.0,
+          "harga_jual": 128000.0,
+          "stok": 15
+        }
+      ],
+      "diameter_cm": 20,
       "tipe_frosting": "Buttercream & Fresh Cream"
     },
     {
       "id_produk": "DM-14",
       "nama_produk": "Peach Fruit Danish Pastry",
-      "kategori": "Pastry & Croissant",
+      "kategori": "Artisan Pastry",
       "deskripsi": "Pastry renyah khas Denmark dengan cream custard manis dan irisan buah peach segar.",
       "gambar_file": "peach_danish.jpg",
       "hpp": 19000.0,
       "margin_persen": 57.9,
       "harga_jual": 37000.0,
-      "stok": 35,
+      "stok": 67,
       "total_terjual": 0,
       "lama_simpan_hari": 2,
       "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 3 menit agar kembali renyah.",
+      "varian_porsi": [
+        {
+          "id_varian": 40,
+          "kode_porsi": "slice",
+          "nama_porsi": "1 Pcs Satuan",
+          "keterangan_porsi": "Danish peach renyah segar",
+          "icon_porsi": "🥐",
+          "harga_modal": 19000.0,
+          "harga_jual": 30000.0,
+          "stok": 35
+        },
+        {
+          "id_varian": 41,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi (Pack Isi 3 Pcs)",
+          "keterangan_porsi": "Paket bertiga nikmat",
+          "icon_porsi": "📦",
+          "harga_modal": 52000.0,
+          "harga_jual": 82000.0,
+          "stok": 20
+        },
+        {
+          "id_varian": 42,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Hampers (6 Pcs)",
+          "keterangan_porsi": "Kotak hampers pastry elegan",
+          "icon_porsi": "🎁",
+          "harga_modal": 98000.0,
+          "harga_jual": 155000.0,
+          "stok": 12
+        }
+      ],
       "layer_butter": 27,
       "menit_hangat": 3
     },
     {
       "id_produk": "DM-15",
       "nama_produk": "Choco Chip Soft Cookies",
-      "kategori": "Pastry & Croissant",
+      "kategori": "Cookies & Macaron",
       "deskripsi": "Kukis panggang bertekstur chewy renyah dengan lelehan cokelat chips melimpah di setiap gigitan.",
       "gambar_file": "cookies.jpg",
       "hpp": 13000.0,
       "margin_persen": 69.2,
-      "harga_jual": 28000.0,
-      "stok": 45,
+      "harga_jual": 27000.0,
+      "stok": 85,
       "total_terjual": 0,
-      "lama_simpan_hari": 2,
-      "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 1 menit agar kembali renyah.",
-      "layer_butter": 12,
-      "menit_hangat": 1
+      "lama_simpan_hari": 14,
+      "instruksi_simpan": "Simpan dalam toples/wadah kedap udara di tempat sejuk dan kering. Tahan hingga 14 hari.",
+      "varian_porsi": [
+        {
+          "id_varian": 43,
+          "kode_porsi": "slice",
+          "nama_porsi": "Pack Mini (3 Pcs)",
+          "keterangan_porsi": "Camilan kukis renyah",
+          "icon_porsi": "🍪",
+          "harga_modal": 13000.0,
+          "harga_jual": 22000.0,
+          "stok": 45
+        },
+        {
+          "id_varian": 44,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi (Toples Sedang 8 Pcs)",
+          "keterangan_porsi": "Toples cemilan meja",
+          "icon_porsi": "📦",
+          "harga_modal": 35000.0,
+          "harga_jual": 55000.0,
+          "stok": 25
+        },
+        {
+          "id_varian": 45,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Gift Box (16 Pcs)",
+          "keterangan_porsi": "Gift box tart hampers cookies",
+          "icon_porsi": "🎁",
+          "harga_modal": 68000.0,
+          "harga_jual": 105000.0,
+          "stok": 15
+        }
+      ],
+      "bahan_utama": "California Almond & Belgian Choco",
+      "kemasan_jar": true
     },
     {
       "id_produk": "DM-16",
       "nama_produk": "Rainbow Pastel Macarons",
-      "kategori": "Pastry & Croissant",
+      "kategori": "Cookies & Macaron",
       "deskripsi": "Satu set biskuit meringue almond khas Prancis dengan aneka rasa dan warna pastel imut.",
       "gambar_file": "macaron.jpg",
       "hpp": 22000.0,
       "margin_persen": 59.1,
-      "harga_jual": 42000.0,
-      "stok": 30,
+      "harga_jual": 41000.0,
+      "stok": 60,
       "total_terjual": 0,
-      "lama_simpan_hari": 2,
-      "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 1 menit agar kembali renyah.",
-      "layer_butter": 12,
-      "menit_hangat": 1
+      "lama_simpan_hari": 14,
+      "instruksi_simpan": "Simpan dalam toples/wadah kedap udara di tempat sejuk dan kering. Tahan hingga 14 hari.",
+      "varian_porsi": [
+        {
+          "id_varian": 46,
+          "kode_porsi": "slice",
+          "nama_porsi": "Box Mini (4 Pcs)",
+          "keterangan_porsi": "Macaron aneka rasa cantik",
+          "icon_porsi": "🍬",
+          "harga_modal": 22000.0,
+          "harga_jual": 35000.0,
+          "stok": 30
+        },
+        {
+          "id_varian": 47,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi (Box Sedang 8 Pcs)",
+          "keterangan_porsi": "Pilihan 8 warna pastel",
+          "icon_porsi": "📦",
+          "harga_modal": 42000.0,
+          "harga_jual": 65000.0,
+          "stok": 20
+        },
+        {
+          "id_varian": 48,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart Gift (16 Pcs)",
+          "keterangan_porsi": "Kotak gift box mewah hampers",
+          "icon_porsi": "🎁",
+          "harga_modal": 80000.0,
+          "harga_jual": 125000.0,
+          "stok": 10
+        }
+      ],
+      "bahan_utama": "California Almond & Belgian Choco",
+      "kemasan_jar": true
     },
     {
       "id_produk": "DM-17",
@@ -265,26 +786,90 @@
       "hpp": 20000.0,
       "margin_persen": 60.0,
       "harga_jual": 52000.0,
-      "stok": 35,
+      "stok": 65,
       "total_terjual": 0,
       "lama_simpan_hari": 3,
       "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
-      "diameter_cm": 18,
+      "varian_porsi": [
+        {
+          "id_varian": 49,
+          "kode_porsi": "slice",
+          "nama_porsi": "Per Slice / Potong",
+          "keterangan_porsi": "1 iris lotus cheesecake",
+          "icon_porsi": "🍰",
+          "harga_modal": 20000.0,
+          "harga_jual": 32000.0,
+          "stok": 35
+        },
+        {
+          "id_varian": 50,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi / Half Tart (12 cm)",
+          "keterangan_porsi": "Cocok untuk 2-3 orang",
+          "icon_porsi": "🎂",
+          "harga_modal": 48000.0,
+          "harga_jual": 75000.0,
+          "stok": 18
+        },
+        {
+          "id_varian": 51,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart (20 cm)",
+          "keterangan_porsi": "Cheesecake utuh 1 kotak tart",
+          "icon_porsi": "🎂",
+          "harga_modal": 90000.0,
+          "harga_jual": 140000.0,
+          "stok": 12
+        }
+      ],
+      "diameter_cm": 20,
       "tipe_frosting": "Buttercream & Fresh Cream"
     },
     {
       "id_produk": "DM-18",
       "nama_produk": "Warm Apple Cinnamon Pie",
-      "kategori": "Pastry & Croissant",
+      "kategori": "Artisan Pastry",
       "deskripsi": "Pie panggang kulit renyah berisi potongan apel manis berbumbu kayu manis hangat aromatik.",
       "gambar_file": "apple_pie.jpg",
       "hpp": 15000.0,
       "margin_persen": 66.7,
       "harga_jual": 32000.0,
-      "stok": 35,
+      "stok": 67,
       "total_terjual": 0,
       "lama_simpan_hari": 2,
       "instruksi_simpan": "Simpan di suhu ruang dalam wadah kedap udara. Hangatkan di oven/airfryer 180°C selama 3 menit agar kembali renyah.",
+      "varian_porsi": [
+        {
+          "id_varian": 52,
+          "kode_porsi": "slice",
+          "nama_porsi": "Per Slice / Potong",
+          "keterangan_porsi": "1 slice pie apel wangi",
+          "icon_porsi": "🥧",
+          "harga_modal": 15000.0,
+          "harga_jual": 25000.0,
+          "stok": 35
+        },
+        {
+          "id_varian": 53,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Pie (15 cm)",
+          "keterangan_porsi": "Setengah loyang pie apel",
+          "icon_porsi": "🥧",
+          "harga_modal": 36000.0,
+          "harga_jual": 58000.0,
+          "stok": 20
+        },
+        {
+          "id_varian": 54,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart Pie (22 cm)",
+          "keterangan_porsi": "1 loyang pie utuh kotak tart",
+          "icon_porsi": "🥧",
+          "harga_modal": 70000.0,
+          "harga_jual": 110000.0,
+          "stok": 12
+        }
+      ],
       "layer_butter": 27,
       "menit_hangat": 3
     },
@@ -297,28 +882,166 @@
       "hpp": 18000.0,
       "margin_persen": 55.6,
       "harga_jual": 48000.0,
-      "stok": 35,
+      "stok": 67,
       "total_terjual": 0,
       "lama_simpan_hari": 3,
       "instruksi_simpan": "Simpan dalam chiller kulkas (suhu 4°C - 8°C). Hindari paparan panas langsung. Konsumsi dalam 3 hari.",
-      "diameter_cm": 18,
+      "varian_porsi": [
+        {
+          "id_varian": 55,
+          "kode_porsi": "slice",
+          "nama_porsi": "Per Slice / Potong",
+          "keterangan_porsi": "1 slice bolu sifon matcha lembut",
+          "icon_porsi": "🍰",
+          "harga_modal": 18000.0,
+          "harga_jual": 28000.0,
+          "stok": 35
+        },
+        {
+          "id_varian": 56,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi / Half Tart (12 cm)",
+          "keterangan_porsi": "Cocok untuk 2-3 orang",
+          "icon_porsi": "🎂",
+          "harga_modal": 45000.0,
+          "harga_jual": 70000.0,
+          "stok": 20
+        },
+        {
+          "id_varian": 57,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Kotak Tart (20 cm)",
+          "keterangan_porsi": "Kue bolu lapis utuh 1 kotak tart",
+          "icon_porsi": "🎂",
+          "harga_modal": 86000.0,
+          "harga_jual": 135000.0,
+          "stok": 12
+        }
+      ],
+      "diameter_cm": 20,
       "tipe_frosting": "Buttercream & Fresh Cream"
     },
     {
       "id_produk": "DM-20",
       "nama_produk": "Boston Cream Donut",
-      "kategori": "Donat Gourmet",
+      "kategori": "Donat Empuk",
       "deskripsi": "Donat bulat tanpa lubang berisikan vla custard vanila dingin dengan balutan cokelat pekat.",
       "gambar_file": "donat_boston.jpg",
       "hpp": 11000.0,
       "margin_persen": 63.6,
       "harga_jual": 21500.0,
-      "stok": 50,
+      "stok": 96,
       "total_terjual": 0,
       "lama_simpan_hari": 1,
       "instruksi_simpan": "Sangat disarankan dikonsumsi di hari yang sama. Simpan di wadah tertutup pada suhu ruang sejuk.",
+      "varian_porsi": [
+        {
+          "id_varian": 58,
+          "kode_porsi": "slice",
+          "nama_porsi": "1 Pcs Satuan",
+          "keterangan_porsi": "Donat isi vla custard personal",
+          "icon_porsi": "🍩",
+          "harga_modal": 11000.0,
+          "harga_jual": 18000.0,
+          "stok": 50
+        },
+        {
+          "id_varian": 59,
+          "kode_porsi": "half",
+          "nama_porsi": "1/2 Porsi / 1/2 Lusin (Box 6 pcs)",
+          "keterangan_porsi": "Paket box isi 6 donat",
+          "icon_porsi": "📦",
+          "harga_modal": 30000.0,
+          "harga_jual": 49000.0,
+          "stok": 28
+        },
+        {
+          "id_varian": 60,
+          "kode_porsi": "whole",
+          "nama_porsi": "1 Porsi Utuh / 1 Lusin (1 Kotak Box Tart)",
+          "keterangan_porsi": "12 pcs dalam box tart pesta",
+          "icon_porsi": "🎁",
+          "harga_modal": 58000.0,
+          "harga_jual": 92000.0,
+          "stok": 18
+        }
+      ],
       "glaze": "Glaze Pastel Lumer",
       "filling": "Vla Custard"
+    }
+  ],
+  "addons": [
+    {
+      "id_addon": 1,
+      "kode_addon": "lilin-std",
+      "nama_addon": "Lilin Standard (2 Batang)",
+      "icon_addon": "🕯️",
+      "harga_addon": 0.0,
+      "is_gratis": true,
+      "stok_addon": 200
+    },
+    {
+      "id_addon": 2,
+      "kode_addon": "lilin-spiral",
+      "nama_addon": "Lilin Spiral Metalik Mewah",
+      "icon_addon": "🕯️",
+      "harga_addon": 5000.0,
+      "is_gratis": false,
+      "stok_addon": 120
+    },
+    {
+      "id_addon": 3,
+      "kode_addon": "lilin-angka",
+      "nama_addon": "Lilin Angka Gold / Rose Gold",
+      "icon_addon": "🕯️",
+      "harga_addon": 8000.0,
+      "is_gratis": false,
+      "stok_addon": 150
+    },
+    {
+      "id_addon": 4,
+      "kode_addon": "lilin-sparkler",
+      "nama_addon": "Lilin Magic Sparkler (Kembang Api Tart)",
+      "icon_addon": "✨",
+      "harga_addon": 12000.0,
+      "is_gratis": false,
+      "stok_addon": 80
+    },
+    {
+      "id_addon": 5,
+      "kode_addon": "topper-hbd",
+      "nama_addon": "Topper Akrilik \"Happy Birthday\"",
+      "icon_addon": "🎂",
+      "harga_addon": 10000.0,
+      "is_gratis": false,
+      "stok_addon": 90
+    },
+    {
+      "id_addon": 6,
+      "kode_addon": "kartu-ucapan",
+      "nama_addon": "Kartu Ucapan Custom (Greeting Card)",
+      "icon_addon": "💌",
+      "harga_addon": 5000.0,
+      "is_gratis": false,
+      "stok_addon": 250
+    },
+    {
+      "id_addon": 7,
+      "kode_addon": "set-pisau-piring",
+      "nama_addon": "Pisau Tart Segitiga & Piring Set (5 pcs)",
+      "icon_addon": "🍴",
+      "harga_addon": 7000.0,
+      "is_gratis": false,
+      "stok_addon": 110
+    },
+    {
+      "id_addon": 8,
+      "kode_addon": "box-pita-mewah",
+      "nama_addon": "Pita Satin & Box Hampers Eksklusif",
+      "icon_addon": "🎀",
+      "harga_addon": 15000.0,
+      "is_gratis": false,
+      "stok_addon": 75
     }
   ],
   "vouchers": [
@@ -328,7 +1051,11 @@
       "tipe": "persen",
       "nilai": 15.0,
       "min_belanja": 0.0,
-      "kategori_khusus": "Semua"
+      "kategori_khusus": "Semua",
+      "kuota": 100,
+      "status_voucher": "Aktif",
+      "tgl_mulai": "2026-01-01",
+      "tgl_berakhir": "2027-12-31"
     },
     {
       "kode": "PAGIMANIS",
@@ -336,7 +1063,11 @@
       "tipe": "potongan",
       "nilai": 15000.0,
       "min_belanja": 50000.0,
-      "kategori_khusus": "Semua"
+      "kategori_khusus": "Semua",
+      "kuota": 80,
+      "status_voucher": "Aktif",
+      "tgl_mulai": "2026-01-01",
+      "tgl_berakhir": "2027-12-31"
     },
     {
       "kode": "ULTAHMANIS",
@@ -344,7 +1075,11 @@
       "tipe": "persen",
       "nilai": 25.0,
       "min_belanja": 100000.0,
-      "kategori_khusus": "Semua"
+      "kategori_khusus": "Semua",
+      "kuota": 60,
+      "status_voucher": "Aktif",
+      "tgl_mulai": "2026-01-01",
+      "tgl_berakhir": "2027-12-31"
     },
     {
       "kode": "DONUT75",
@@ -352,7 +1087,11 @@
       "tipe": "potongan",
       "nilai": 15000.0,
       "min_belanja": 40000.0,
-      "kategori_khusus": "Semua"
+      "kategori_khusus": "Semua",
+      "kuota": 90,
+      "status_voucher": "Aktif",
+      "tgl_mulai": "2026-01-01",
+      "tgl_berakhir": "2027-12-31"
     },
     {
       "kode": "FREEONGKIR",
@@ -360,7 +1099,11 @@
       "tipe": "ongkir",
       "nilai": 10000.0,
       "min_belanja": 80000.0,
-      "kategori_khusus": "Semua"
+      "kategori_khusus": "Semua",
+      "kuota": 150,
+      "status_voucher": "Aktif",
+      "tgl_mulai": "2026-01-01",
+      "tgl_berakhir": "2027-12-31"
     },
     {
       "kode": "HAMPERSRAYA",
@@ -368,7 +1111,11 @@
       "tipe": "persen",
       "nilai": 20.0,
       "min_belanja": 200000.0,
-      "kategori_khusus": "Semua"
+      "kategori_khusus": "Semua",
+      "kuota": 40,
+      "status_voucher": "Nonaktif",
+      "tgl_mulai": "2026-01-01",
+      "tgl_berakhir": "2027-12-31"
     }
   ],
   "pesanan": [
@@ -380,60 +1127,86 @@
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-01 09:15:00",
+      "tanggal_kirim": "2026-06-02",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tolong kirim tepat waktu",
       "subtotal": 160000.0,
       "diskon_voucher": 21000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 148250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 149000.0,
       "items": [
         {
           "id_produk": "DM-01",
           "nama": "Strawberry Shortcake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 140000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Happy Birthday Alya!",
           "subtotal": 140000.0
         },
         {
           "id_produk": "DM-02",
           "nama": "Fudgy Chocolate Brownie",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 20000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 20000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Ketintang Baru III No. 14",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260602-1002",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Bagas Pratama Wijaya",
       "kontak_wa": "081234567802",
       "metode_bayar": "Transfer Bank BCA",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-02 10:30:00",
+      "tanggal_kirim": "2026-06-03",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 105000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 107000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 105000.0,
       "items": [
         {
           "id_produk": "DM-07",
           "nama": "Golden Butter Croissant",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 75000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 75000.0
         },
         {
           "id_produk": "DM-05",
           "nama": "Pastel Glazed Donuts",
-          "kategori": "Donat Gourmet",
+          "kategori": "Donat Empuk",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 15000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 30000.0
         }
       ]
@@ -446,30 +1219,45 @@
       "metode_bayar": "Transfer Bank Mandiri",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-03 14:20:00",
+      "tanggal_kirim": "2026-06-06",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Acara ulang tahun jam 4 sore",
       "subtotal": 218000.0,
       "diskon_voucher": 42000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 185250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 186000.0,
       "items": [
         {
           "id_produk": "DM-08",
           "nama": "Velvet Bloom Tart",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 168000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "HBD Citra ke-20",
           "subtotal": 168000.0
         },
         {
           "id_produk": "DM-03",
           "nama": "Sweet Berry Cupcake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 25000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 50000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Gubeng Kertajaya V No. 21",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260604-1004",
@@ -479,30 +1267,45 @@
       "metode_bayar": "COD (Bayar di Tempat)",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-04 11:05:00",
+      "tanggal_kirim": "2026-06-05",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 106000.0,
       "diskon_voucher": 15000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 100250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 101000.0,
       "items": [
         {
           "id_produk": "DM-05",
           "nama": "Pastel Glazed Donuts",
-          "kategori": "Donat Gourmet",
+          "kategori": "Donat Empuk",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 78000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Weekend Sweet!",
           "subtotal": 78000.0
         },
         {
           "id_produk": "DM-10",
           "nama": "Cinnamon Sugar Ring Donut",
-          "kategori": "Donat Gourmet",
+          "kategori": "Donat Empuk",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 14000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 28000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Rungkut Asri Tengah No. 19",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260605-1005",
@@ -512,52 +1315,74 @@
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-05 16:40:00",
+      "tanggal_kirim": "2026-06-06",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Titip di satpam jika rumah kosong",
       "subtotal": 120000.0,
       "diskon_voucher": 10000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 119250.0,
+      "ongkir": 0.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 110000.0,
       "items": [
         {
           "id_produk": "DM-06",
           "nama": "Matcha Roll Cake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 98000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 98000.0
         },
         {
           "id_produk": "DM-15",
           "nama": "Choco Chip Soft Cookies",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Cookies & Macaron",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 22000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 22000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Manyar Kertoarjo IV No. 33",
+      "jarak_km": 1.8,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260606-1006",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Fajar Nugroho Santoso",
       "kontak_wa": "081234567806",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-06 08:50:00",
+      "tanggal_kirim": "2026-06-07",
+      "waktu_kirim": "09:00 - 11:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 56000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 58000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 56000.0,
       "items": [
         {
           "id_produk": "DM-01",
           "nama": "Strawberry Shortcake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 28000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 56000.0
         }
       ]
@@ -570,30 +1395,45 @@
       "metode_bayar": "Transfer Bank BCA",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-07 13:10:00",
+      "tanggal_kirim": "2026-06-10",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Jangan sampai miring kuenya",
       "subtotal": 190000.0,
       "diskon_voucher": 38750.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 160500.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 161250.0,
       "items": [
         {
           "id_produk": "DM-04",
           "nama": "New York Cheesecake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 155000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Happy Graduation Gita",
           "subtotal": 155000.0
         },
         {
           "id_produk": "DM-08",
           "nama": "Velvet Bloom Tart",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 35000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 35000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Mulyosari Timur No. 45",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260608-1008",
@@ -603,30 +1443,45 @@
       "metode_bayar": "Transfer Bank BRI",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-08 15:25:00",
+      "tanggal_kirim": "2026-06-09",
+      "waktu_kirim": "08:00 - 10:00",
+      "catatan_pesanan": "Untuk rapat pagi",
       "subtotal": 116000.0,
       "diskon_voucher": 15000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 110250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 111000.0,
       "items": [
         {
           "id_produk": "DM-09",
           "nama": "Parisian Chocolate Eclair",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 88000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 88000.0
         },
         {
           "id_produk": "DM-07",
           "nama": "Golden Butter Croissant",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 28000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 28000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Gayungsari Barat III No. 7",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260609-1009",
@@ -636,22 +1491,33 @@
       "metode_bayar": "COD (Bayar di Tempat)",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-09 17:00:00",
+      "tanggal_kirim": "2026-06-10",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 65000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 74250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 75000.0,
       "items": [
         {
           "id_produk": "DM-03",
           "nama": "Sweet Berry Cupcake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 65000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 65000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Pondok Chandra Indah No. 52",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260610-1010",
@@ -661,30 +1527,45 @@
       "metode_bayar": "Transfer Bank BNI",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-10 12:00:00",
+      "tanggal_kirim": "2026-06-11",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 170000.0,
       "diskon_voucher": 10000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 169250.0,
+      "ongkir": 0.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 160000.0,
       "items": [
         {
           "id_produk": "DM-03",
           "nama": "Sweet Berry Cupcake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 120000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Congrats Team!",
           "subtotal": 120000.0
         },
         {
           "id_produk": "DM-13",
           "nama": "Choco Lava Molten Cake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 25000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 50000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Taman Pinang Indah Blok F-8",
+      "jarak_km": 1.8,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260612-1011",
@@ -694,52 +1575,74 @@
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-12 09:30:00",
+      "tanggal_kirim": "2026-06-13",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Pita warna pink ya kak",
       "subtotal": 166000.0,
       "diskon_voucher": 21000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 154250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 155000.0,
       "items": [
         {
           "id_produk": "DM-07",
           "nama": "Golden Butter Croissant",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 140000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Selamat Pagi Keluarga",
           "subtotal": 140000.0
         },
         {
           "id_produk": "DM-11",
           "nama": "Blueberry Crumble Muffin",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 26000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 26000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Ngagel Jaya Selatan No. 64",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260614-1012",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Lukman Hakim Arifin",
       "kontak_wa": "081234567812",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-14 14:45:00",
+      "tanggal_kirim": "2026-06-15",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 48000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 50000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 48000.0,
       "items": [
         {
           "id_produk": "DM-02",
           "nama": "Fudgy Chocolate Brownie",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 48000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 48000.0
         }
       ]
@@ -752,30 +1655,45 @@
       "metode_bayar": "Transfer Bank BCA",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-15 11:20:00",
+      "tanggal_kirim": "2026-06-18",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Kejutan ulang tahun ibu",
       "subtotal": 180000.0,
       "diskon_voucher": 37500.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 151750.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 152500.0,
       "items": [
         {
           "id_produk": "DM-04",
           "nama": "New York Cheesecake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 150000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Selamat Ulang Tahun Ibu Tercinta",
           "subtotal": 150000.0
         },
         {
           "id_produk": "DM-12",
           "nama": "Classic Italian Tiramisu",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 30000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 30000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Kertajaya Indah Timur No. 11",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260616-1014",
@@ -785,22 +1703,33 @@
       "metode_bayar": "SeaBank",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-16 16:10:00",
+      "tanggal_kirim": "2026-06-17",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 72000.0,
       "diskon_voucher": 15000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 66250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 67000.0,
       "items": [
         {
           "id_produk": "DM-10",
           "nama": "Cinnamon Sugar Ring Donut",
-          "kategori": "Donat Gourmet",
+          "kategori": "Donat Empuk",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 72000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 72000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Wonokromo Tangkis No. 28",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260618-1015",
@@ -810,22 +1739,33 @@
       "metode_bayar": "COD (Bayar di Tempat)",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-18 10:05:00",
+      "tanggal_kirim": "2026-06-19",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 52000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 61250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 62000.0,
       "items": [
         {
           "id_produk": "DM-06",
           "nama": "Matcha Roll Cake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 52000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 52000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Waru Permai No. 15",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260620-1016",
@@ -835,30 +1775,45 @@
       "metode_bayar": "Transfer Bank BSI",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-20 13:50:00",
+      "tanggal_kirim": "2026-06-21",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Hubungi WA saat kurir sampai",
       "subtotal": 145000.0,
       "diskon_voucher": 10000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 144250.0,
+      "ongkir": 0.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 135000.0,
       "items": [
         {
           "id_produk": "DM-12",
           "nama": "Classic Italian Tiramisu",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 115000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Best Wishes Putri",
           "subtotal": 115000.0
         },
         {
           "id_produk": "DM-14",
           "nama": "Peach Fruit Danish Pastry",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 30000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 30000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Kebonsari Elveka III No. 9",
+      "jarak_km": 1.8,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260622-1017",
@@ -868,52 +1823,74 @@
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-22 08:40:00",
+      "tanggal_kirim": "2026-06-23",
+      "waktu_kirim": "09:00 - 11:00",
+      "catatan_pesanan": "Sajikan hangat",
       "subtotal": 187000.0,
       "diskon_voucher": 15000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 181250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 182000.0,
       "items": [
         {
           "id_produk": "DM-14",
           "nama": "Peach Fruit Danish Pastry",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 155000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 155000.0
         },
         {
           "id_produk": "DM-09",
           "nama": "Parisian Chocolate Eclair",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 32000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 32000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Citraland Emerald Blok D-5",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260624-1018",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Rizky Febian Kurniawan",
       "kontak_wa": "081234567818",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-24 15:15:00",
+      "tanggal_kirim": "2026-06-25",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 55000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 57000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 55000.0,
       "items": [
         {
           "id_produk": "DM-15",
           "nama": "Choco Chip Soft Cookies",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Cookies & Macaron",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 55000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 55000.0
         }
       ]
@@ -926,30 +1903,45 @@
       "metode_bayar": "Transfer Bank Mandiri",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-25 18:00:00",
+      "tanggal_kirim": "2026-06-26",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 160000.0,
       "diskon_voucher": 18750.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 150500.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 151250.0,
       "items": [
         {
           "id_produk": "DM-16",
           "nama": "Rainbow Pastel Macarons",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Cookies & Macaron",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 125000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Sweet Gift for Siti",
           "subtotal": 125000.0
         },
         {
           "id_produk": "DM-16",
           "nama": "Rainbow Pastel Macarons",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Cookies & Macaron",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 35000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 35000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Dr. Wahidin Sudirohusodo No. 31",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260627-1020",
@@ -959,22 +1951,33 @@
       "metode_bayar": "COD (Bayar di Tempat)",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-06-27 11:30:00",
+      "tanggal_kirim": "2026-06-28",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 68000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 77250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 78000.0,
       "items": [
         {
           "id_produk": "DM-01",
           "nama": "Strawberry Shortcake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 68000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 68000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Kartini Raya No. 17",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260701-1021",
@@ -984,30 +1987,45 @@
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-01 09:20:00",
+      "tanggal_kirim": "2026-07-02",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 130000.0,
       "diskon_voucher": 10000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 129250.0,
+      "ongkir": 0.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 120000.0,
       "items": [
         {
           "id_produk": "DM-15",
           "nama": "Choco Chip Soft Cookies",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Cookies & Macaron",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 105000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 105000.0
         },
         {
           "id_produk": "DM-18",
           "nama": "Warm Apple Cinnamon Pie",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 25000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 25000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Lidah Wetan V No. 12",
+      "jarak_km": 1.8,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260703-1022",
@@ -1017,30 +2035,45 @@
       "metode_bayar": "Transfer Bank BCA",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-03 14:10:00",
+      "tanggal_kirim": "2026-07-06",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Tart ultah anak",
       "subtotal": 184000.0,
       "diskon_voucher": 37000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 156250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 157000.0,
       "items": [
         {
           "id_produk": "DM-17",
           "nama": "Lotus Biscoff Cheesecake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 148000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "HBD Jagoan Kecil 5 Tahun",
           "subtotal": 148000.0
         },
         {
           "id_produk": "DM-20",
           "nama": "Boston Cream Donut",
-          "kategori": "Donat Gourmet",
+          "kategori": "Donat Empuk",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 18000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 36000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Margorejo Indah No. 40",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260705-1023",
@@ -1050,52 +2083,74 @@
       "metode_bayar": "Transfer Bank BCA",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-05 16:45:00",
+      "tanggal_kirim": "2026-07-08",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Kemasan hampers eksklusif",
       "subtotal": 183000.0,
       "diskon_voucher": 38750.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 153500.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 154250.0,
       "items": [
         {
           "id_produk": "DM-17",
           "nama": "Lotus Biscoff Cheesecake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 155000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Happy Anniversary Wulan & Suami",
           "subtotal": 155000.0
         },
         {
           "id_produk": "DM-19",
           "nama": "Matcha Chiffon Layer Cake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 28000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 28000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Pakuwon City Laguna Blok K-2",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260707-1024",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Yoga Aditya Nugraha",
       "kontak_wa": "081234567824",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-07 10:00:00",
+      "tanggal_kirim": "2026-07-08",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 44000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 46000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 44000.0,
       "items": [
         {
           "id_produk": "DM-06",
           "nama": "Matcha Roll Cake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 22000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 44000.0
         }
       ]
@@ -1108,22 +2163,33 @@
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-09 12:30:00",
+      "tanggal_kirim": "2026-07-10",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 92000.0,
       "diskon_voucher": 15000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 86250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 87000.0,
       "items": [
         {
           "id_produk": "DM-20",
           "nama": "Boston Cream Donut",
-          "kategori": "Donat Gourmet",
+          "kategori": "Donat Empuk",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 92000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 92000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Pagesangan Asri II No. 16",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260711-1026",
@@ -1133,30 +2199,45 @@
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-11 08:15:00",
+      "tanggal_kirim": "2026-07-12",
+      "waktu_kirim": "09:00 - 11:00",
+      "catatan_pesanan": "Sarapan akhir pekan",
       "subtotal": 220000.0,
       "diskon_voucher": 15000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 214250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 215000.0,
       "items": [
         {
           "id_produk": "DM-11",
           "nama": "Blueberry Crumble Muffin",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 138000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 138000.0
         },
         {
           "id_produk": "DM-14",
           "nama": "Peach Fruit Danish Pastry",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 82000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 82000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Ketintang Baru III No. 14",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260713-1027",
@@ -1166,44 +2247,62 @@
       "metode_bayar": "Transfer Bank Mandiri",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-13 15:40:00",
+      "tanggal_kirim": "2026-07-14",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 110000.0,
       "diskon_voucher": 10000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 109250.0,
+      "ongkir": 0.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 100000.0,
       "items": [
         {
           "id_produk": "DM-18",
           "nama": "Warm Apple Cinnamon Pie",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 110000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Warm Wishes",
           "subtotal": 110000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Gubeng Kertajaya V No. 21",
+      "jarak_km": 1.8,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260715-1028",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Eka Septiani Rahayu",
       "kontak_wa": "081234567805",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-15 11:10:00",
+      "tanggal_kirim": "2026-07-16",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 64000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 66000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 64000.0,
       "items": [
         {
           "id_produk": "DM-04",
           "nama": "New York Cheesecake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 32000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 64000.0
         }
       ]
@@ -1216,30 +2315,45 @@
       "metode_bayar": "Transfer Bank BCA",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-17 17:20:00",
+      "tanggal_kirim": "2026-07-20",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Tambahkan lilin sparkler",
       "subtotal": 177000.0,
       "diskon_voucher": 36750.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 149500.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 150250.0,
       "items": [
         {
           "id_produk": "DM-19",
           "nama": "Matcha Chiffon Layer Cake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 147000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Sparkle Day Gita!",
           "subtotal": 147000.0
         },
         {
           "id_produk": "DM-03",
           "nama": "Sweet Berry Cupcake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 30000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Sweet Cupcake",
           "subtotal": 30000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Mulyosari Timur No. 45",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260719-1030",
@@ -1249,22 +2363,33 @@
       "metode_bayar": "COD (Bayar di Tempat)",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-19 13:05:00",
+      "tanggal_kirim": "2026-07-20",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 70000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 79250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 80000.0,
       "items": [
         {
           "id_produk": "DM-19",
           "nama": "Matcha Chiffon Layer Cake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 70000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 70000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Gayungsari Barat III No. 7",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260721-1031",
@@ -1274,22 +2399,33 @@
       "metode_bayar": "SeaBank",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-21 09:50:00",
+      "tanggal_kirim": "2026-07-22",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 90000.0,
       "diskon_voucher": 10000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 89250.0,
+      "ongkir": 0.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 80000.0,
       "items": [
         {
           "id_produk": "DM-02",
           "nama": "Fudgy Chocolate Brownie",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 90000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Choco Lovers",
           "subtotal": 90000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Ngagel Jaya Selatan No. 64",
+      "jarak_km": 1.8,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260723-1032",
@@ -1299,52 +2435,74 @@
       "metode_bayar": "Transfer Bank BCA",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-23 14:30:00",
+      "tanggal_kirim": "2026-07-24",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 221000.0,
       "diskon_voucher": 15000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 215250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 216000.0,
       "items": [
         {
           "id_produk": "DM-09",
           "nama": "Parisian Chocolate Eclair",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 165000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 165000.0
         },
         {
           "id_produk": "DM-07",
           "nama": "Golden Butter Croissant",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 28000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 56000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Kertajaya Indah Timur No. 11",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260725-1033",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Putri Ayu Lestari",
       "kontak_wa": "081234567816",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-25 16:00:00",
+      "tanggal_kirim": "2026-07-26",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 58000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 60000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 58000.0,
       "items": [
         {
           "id_produk": "DM-18",
           "nama": "Warm Apple Cinnamon Pie",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 58000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 58000.0
         }
       ]
@@ -1357,22 +2515,33 @@
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-27 10:45:00",
+      "tanggal_kirim": "2026-07-28",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Untuk acara arisan",
       "subtotal": 84000.0,
       "diskon_voucher": 15000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 78250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 79000.0,
       "items": [
         {
           "id_produk": "DM-05",
           "nama": "Pastel Glazed Donuts",
-          "kategori": "Donat Gourmet",
+          "kategori": "Donat Empuk",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 42000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 84000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Citraland Emerald Blok D-5",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260729-1035",
@@ -1382,22 +2551,33 @@
       "metode_bayar": "Transfer Bank BNI",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-07-29 12:15:00",
+      "tanggal_kirim": "2026-07-30",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 85000.0,
       "diskon_voucher": 10000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 84250.0,
+      "ongkir": 0.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 75000.0,
       "items": [
         {
           "id_produk": "DM-08",
           "nama": "Velvet Bloom Tart",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 85000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 85000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Margorejo Indah No. 40",
+      "jarak_km": 1.8,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260801-1036",
@@ -1407,52 +2587,74 @@
       "metode_bayar": "Transfer Bank BCA",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-08-01 15:30:00",
+      "tanggal_kirim": "2026-08-04",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Kue anniversary pernikahan",
       "subtotal": 215000.0,
       "diskon_voucher": 43750.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 180500.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 181250.0,
       "items": [
         {
           "id_produk": "DM-08",
           "nama": "Velvet Bloom Tart",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 175000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Happy Anniversary ke-10",
           "subtotal": 175000.0
         },
         {
           "id_produk": "DM-16",
           "nama": "Rainbow Pastel Macarons",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Cookies & Macaron",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 40000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "With Love",
           "subtotal": 40000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Pakuwon City Laguna Blok K-2",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260803-1037",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Bagas Pratama Wijaya",
       "kontak_wa": "081234567802",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-08-03 09:10:00",
+      "tanggal_kirim": "2026-08-04",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 60000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 62000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 60000.0,
       "items": [
         {
           "id_produk": "DM-12",
           "nama": "Classic Italian Tiramisu",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 60000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 60000.0
         }
       ]
@@ -1465,22 +2667,33 @@
       "metode_bayar": "Transfer Bank BRI",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-08-05 11:25:00",
+      "tanggal_kirim": "2026-08-06",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 128000.0,
       "diskon_voucher": 10000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 127250.0,
+      "ongkir": 0.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 118000.0,
       "items": [
         {
           "id_produk": "DM-13",
           "nama": "Choco Lava Molten Cake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 128000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Party Time!",
           "subtotal": 128000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Rungkut Asri Tengah No. 19",
+      "jarak_km": 1.8,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260808-1039",
@@ -1490,22 +2703,33 @@
       "metode_bayar": "COD (Bayar di Tempat)",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-08-08 14:50:00",
+      "tanggal_kirim": "2026-08-09",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 49000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 58250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 59000.0,
       "items": [
         {
           "id_produk": "DM-20",
           "nama": "Boston Cream Donut",
-          "kategori": "Donat Gourmet",
+          "kategori": "Donat Empuk",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 49000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 49000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Wiyung Indah Blok B-12",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260810-1040",
@@ -1515,22 +2739,33 @@
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-08-10 16:20:00",
+      "tanggal_kirim": "2026-08-11",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 140000.0,
       "diskon_voucher": 21000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 128250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 129000.0,
       "items": [
         {
           "id_produk": "DM-01",
           "nama": "Strawberry Shortcake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 140000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "HBD Indah Sayang",
           "subtotal": 140000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Pondok Chandra Indah No. 52",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260812-1041",
@@ -1540,44 +2775,62 @@
       "metode_bayar": "Transfer Bank BSI",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-08-12 08:30:00",
+      "tanggal_kirim": "2026-08-13",
+      "waktu_kirim": "09:00 - 11:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 72000.0,
       "diskon_voucher": 15000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 66250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 67000.0,
       "items": [
         {
           "id_produk": "DM-11",
           "nama": "Blueberry Crumble Muffin",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 72000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 72000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Taman Pinang Indah Blok F-8",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260815-1042",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Lukman Hakim Arifin",
       "kontak_wa": "081234567812",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-08-15 13:40:00",
+      "tanggal_kirim": "2026-08-16",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 78000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 80000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 78000.0,
       "items": [
         {
           "id_produk": "DM-04",
           "nama": "New York Cheesecake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 78000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 78000.0
         }
       ]
@@ -1590,22 +2843,33 @@
       "metode_bayar": "Transfer Bank Mandiri",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-08-17 10:00:00",
+      "tanggal_kirim": "2026-08-20",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Merayakan HUT RI & Ultah",
       "subtotal": 135000.0,
       "diskon_voucher": 33750.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 110500.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 111250.0,
       "items": [
         {
           "id_produk": "DM-01",
           "nama": "Strawberry Shortcake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 135000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Dirgahayu & HBD Nanda",
           "subtotal": 135000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Wonokromo Tangkis No. 28",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260820-1044",
@@ -1615,22 +2879,33 @@
       "metode_bayar": "COD (Bayar di Tempat)",
       "status_proses": "Dibatalkan",
       "waktu_dibuat": "2026-08-20 15:10:00",
+      "tanggal_kirim": "2026-08-21",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 65000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 74250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 75000.0,
       "items": [
         {
           "id_produk": "DM-16",
           "nama": "Rainbow Pastel Macarons",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Cookies & Macaron",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 65000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 65000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Waru Permai No. 15",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260822-1045",
@@ -1640,44 +2915,62 @@
       "metode_bayar": "SeaBank",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-08-22 11:55:00",
+      "tanggal_kirim": "2026-08-23",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 98000.0,
       "diskon_voucher": 10000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 97250.0,
+      "ongkir": 0.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 88000.0,
       "items": [
         {
           "id_produk": "DM-06",
           "nama": "Matcha Roll Cake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 98000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 98000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Perak Timur No. 88",
+      "jarak_km": 1.8,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260901-1046",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Siti Nurhaliza Zahra",
       "kontak_wa": "081234567819",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-09-01 09:45:00",
+      "tanggal_kirim": "2026-09-02",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 75000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 77000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 75000.0,
       "items": [
         {
           "id_produk": "DM-17",
           "nama": "Lotus Biscoff Cheesecake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 75000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 75000.0
         }
       ]
@@ -1688,24 +2981,35 @@
       "nama_pelanggan": "Ulfa Dwiyanti Rahma",
       "kontak_wa": "081234567821",
       "metode_bayar": "QRIS",
-      "status_proses": "Siap Diambil/Kirim",
+      "status_proses": "Siap Dikirim/Diambil",
       "waktu_dibuat": "2026-09-05 14:15:00",
+      "tanggal_kirim": "2026-09-06",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 78000.0,
       "diskon_voucher": 15000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 72250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 73000.0,
       "items": [
         {
           "id_produk": "DM-05",
           "nama": "Pastel Glazed Donuts",
-          "kategori": "Donat Gourmet",
+          "kategori": "Donat Empuk",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 78000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 78000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Lidah Wetan V No. 12",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260908-1048",
@@ -1713,24 +3017,35 @@
       "nama_pelanggan": "Wulan Guritno Sari",
       "kontak_wa": "081234567823",
       "metode_bayar": "Transfer Bank BCA",
-      "status_proses": "Sedang Dipanggang",
+      "status_proses": "Diproses Dapur",
       "waktu_dibuat": "2026-09-08 16:30:00",
+      "tanggal_kirim": "2026-09-11",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Lilin angka 20 warna gold",
       "subtotal": 168000.0,
       "diskon_voucher": 42000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 135250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 136000.0,
       "items": [
         {
           "id_produk": "DM-08",
           "nama": "Velvet Bloom Tart",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 168000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Happy 20th Birthday!",
           "subtotal": 168000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Pakuwon City Laguna Blok K-2",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260910-1049",
@@ -1738,24 +3053,35 @@
       "nama_pelanggan": "Yoga Aditya Nugraha",
       "kontak_wa": "081234567824",
       "metode_bayar": "COD (Bayar di Tempat)",
-      "status_proses": "Sedang Dipanggang",
+      "status_proses": "Diproses Dapur",
       "waktu_dibuat": "2026-09-10 10:20:00",
+      "tanggal_kirim": "2026-09-11",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Tidak ada catatan",
       "subtotal": 68000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 77250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 78000.0,
       "items": [
         {
           "id_produk": "DM-13",
           "nama": "Choco Lava Molten Cake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 68000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 68000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Kenjeran Baru No. 73",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260912-1050",
@@ -1765,94 +3091,126 @@
       "metode_bayar": "QRIS",
       "status_proses": "Menunggu Konfirmasi",
       "waktu_dibuat": "2026-09-12 13:00:00",
+      "tanggal_kirim": "2026-09-13",
+      "waktu_kirim": "15:00 - 17:00",
+      "catatan_pesanan": "Mohon dikemas rapi",
       "subtotal": 110000.0,
       "diskon_voucher": 10000.0,
       "kode_voucher": "VOUCHER-DB",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 109250.0,
+      "ongkir": 0.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 100000.0,
       "items": [
         {
           "id_produk": "DM-18",
           "nama": "Warm Apple Cinnamon Pie",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 110000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Untuk Acara Keluarga",
           "subtotal": 110000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Pagesangan Asri II No. 16",
+      "jarak_km": 1.8,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260914-1051",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Pelanggan Toko (Walk-in)",
       "kontak_wa": "081234567800",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-09-14 09:00:00",
+      "tanggal_kirim": "2026-09-14",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Pembeli langsung di kasir",
       "subtotal": 56000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 58000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 56000.0,
       "items": [
         {
           "id_produk": "DM-07",
           "nama": "Golden Butter Croissant",
-          "kategori": "Pastry & Croissant",
+          "kategori": "Artisan Pastry",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 28000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 56000.0
         }
       ]
     },
     {
       "id_pesanan": "DM-20260915-1052",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Pelanggan Toko (Walk-in)",
       "kontak_wa": "081234567800",
       "metode_bayar": "COD (Bayar di Tempat)",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-09-15 11:30:00",
+      "tanggal_kirim": "2026-09-15",
+      "waktu_kirim": "12:00 - 13:00",
+      "catatan_pesanan": "Pembeli langsung di kasir",
       "subtotal": 42000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 44000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 42000.0,
       "items": [
         {
           "id_produk": "DM-05",
           "nama": "Pastel Glazed Donuts",
-          "kategori": "Donat Gourmet",
+          "kategori": "Donat Empuk",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 42000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 42000.0
         }
       ]
     },
     {
       "id_pesanan": "DM-20260916-1053",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Pelanggan Toko (Walk-in)",
       "kontak_wa": "081234567800",
       "metode_bayar": "QRIS",
       "status_proses": "Selesai",
       "waktu_dibuat": "2026-09-16 14:15:00",
+      "tanggal_kirim": "2026-09-16",
+      "waktu_kirim": "15:00 - 16:00",
+      "catatan_pesanan": "Pembeli langsung di kasir",
       "subtotal": 64000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 66000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 64000.0,
       "items": [
         {
           "id_produk": "DM-17",
           "nama": "Lotus Biscoff Cheesecake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 32000.0,
           "qty": 2,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 64000.0
         }
       ]
@@ -1863,46 +3221,64 @@
       "nama_pelanggan": "Pelanggan Toko (Walk-in)",
       "kontak_wa": "081234567800",
       "metode_bayar": "Transfer Bank BCA",
-      "status_proses": "Sedang Dipanggang",
+      "status_proses": "Diproses Dapur",
       "waktu_dibuat": "2026-09-17 16:45:00",
+      "tanggal_kirim": "2026-09-18",
+      "waktu_kirim": "10:00 - 12:00",
+      "catatan_pesanan": "Pesanan ekspres via WA",
       "subtotal": 135000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
-      "ongkir": 6250.0,
-      "biaya_layanan": 3000.0,
-      "total_akhir": 144250.0,
+      "ongkir": 10000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 145000.0,
       "items": [
         {
           "id_produk": "DM-01",
           "nama": "Strawberry Shortcake",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 135000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "Selamat Sukses Selalu",
           "subtotal": 135000.0
         }
-      ]
+      ],
+      "alamat_tujuan": "Jl. Ketintang Madya No. 80 (Tamu Tanpa Akun)",
+      "jarak_km": 3.5,
+      "latitude_tujuan": null,
+      "longitude_tujuan": null
     },
     {
       "id_pesanan": "DM-20260918-1055",
-      "tipe_pesanan": "Ambil di Toko (Takeaway)",
+      "tipe_pesanan": "Ambil di Toko (Pickup)",
       "nama_pelanggan": "Pelanggan Toko (Walk-in)",
       "kontak_wa": "081234567800",
       "metode_bayar": "QRIS",
       "status_proses": "Menunggu Konfirmasi",
       "waktu_dibuat": "2026-09-18 17:30:00",
+      "tanggal_kirim": "2026-09-19",
+      "waktu_kirim": "13:00 - 15:00",
+      "catatan_pesanan": "Pesanan langsung non-member",
       "subtotal": 85000.0,
       "diskon_voucher": 0.0,
       "kode_voucher": "-",
       "ongkir": 0.0,
-      "biaya_layanan": 2000.0,
-      "total_akhir": 87000.0,
+      "biaya_layanan": 0.0,
+      "total_akhir": 85000.0,
       "items": [
         {
           "id_produk": "DM-08",
           "nama": "Velvet Bloom Tart",
           "kategori": "Cake & Tart",
+          "kode_porsi": "slice",
+          "nama_porsi": "Reguler",
           "harga": 85000.0,
           "qty": 1,
+          "addons": [],
+          "tulisan_kue": "",
           "subtotal": 85000.0
         }
       ]

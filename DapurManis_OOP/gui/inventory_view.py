@@ -1,6 +1,7 @@
 # ==============================================================================
 # File: gui/inventory_view.py
-# Deskripsi: Tampilan Manajemen Stok Produk Bakery & Pohon Taksonomi Resep (Tree).
+# Deskripsi: Tampilan Manajemen Stok Produk Bakery (60 SKU Varian Porsi),
+# Voucher Promo Aktif & Kuota, serta Pohon Taksonomi Resep Bahan (Tree).
 # ==============================================================================
 
 import tkinter as tk
@@ -10,12 +11,13 @@ from services.bakery_manager import BakeryManager
 from models.produk_cake import CakeTart
 from models.produk_pastry import PastryCroissant
 from models.produk_donut import DonatGourmet
+from models.produk_cookies import CookiesMacaron
 from gui import theme
 
 
 class InventoryView(tk.Frame):
     """
-    Panel Manajemen Stok Gudang & Visualisasi Struktur Data Tree Resep Bahan.
+    Panel Manajemen Stok Gudang (60 SKU), Voucher Promo, & Visualisasi Tree Resep.
     """
 
     def __init__(self, parent: tk.Widget, manager: BakeryManager):
@@ -31,7 +33,7 @@ class InventoryView(tk.Frame):
 
         tk.Label(
             top_bar,
-            text="📦 Manajemen Gudang Stok & Taksonomi Resep Bahan (Tree)",
+            text="📦 Manajemen Stok (60 Varian Porsi), Voucher & Taksonomi Resep (Tree)",
             font=(theme.FONT_FAMILY, 13, "bold"),
             bg=theme.BG_CARD,
             fg=theme.PRIMARY
@@ -48,31 +50,31 @@ class InventoryView(tk.Frame):
         split = tk.Frame(self, bg=theme.BG_MAIN)
         split.pack(fill=tk.BOTH, expand=True, padx=15, pady=(0, 15))
 
-        # Kiri: Tabel Stok & Tambah Unit
         left_box = tk.Frame(split, bg=theme.BG_CARD, highlightthickness=1, highlightbackground=theme.BORDER_COLOR, padx=12, pady=10)
         left_box.pack(side=tk.LEFT, fill=tk.BOTH, expand=True, padx=(0, 10))
 
-        tk.Label(left_box, text="Daftar Stok Produk Bakery", font=(theme.FONT_FAMILY, 10, "bold"), bg=theme.BG_CARD, fg=theme.TEXT_DARK).pack(anchor="w")
+        tk.Label(left_box, text="Daftar Stok Produk & Varian Porsi (Slice / Half / Whole)", font=(theme.FONT_FAMILY, 10, "bold"), bg=theme.BG_CARD, fg=theme.TEXT_DARK).pack(anchor="w")
 
-        kolom = ("id", "nama", "kategori", "hpp", "stok", "terjual")
-        self.tree_stok = ttk.Treeview(left_box, columns=kolom, show="headings", height=10)
+        kolom = ("id", "nama", "kategori", "varian", "hpp", "harga_jual", "stok")
+        self.tree_stok = ttk.Treeview(left_box, columns=kolom, show="headings", height=12)
         self.tree_stok.heading("id", text="ID")
         self.tree_stok.heading("nama", text="Nama Produk")
         self.tree_stok.heading("kategori", text="Kategori")
-        self.tree_stok.heading("hpp", text="HPP (Private)")
-        self.tree_stok.heading("stok", text="Stok Sisa")
-        self.tree_stok.heading("terjual", text="Terjual")
+        self.tree_stok.heading("varian", text="Porsi")
+        self.tree_stok.heading("hpp", text="Modal HPP")
+        self.tree_stok.heading("harga_jual", text="Harga Jual")
+        self.tree_stok.heading("stok", text="Stok")
 
-        self.tree_stok.column("id", width=60, anchor="center")
-        self.tree_stok.column("nama", width=160, anchor="w")
-        self.tree_stok.column("kategori", width=120, anchor="w")
-        self.tree_stok.column("hpp", width=95, anchor="center")
-        self.tree_stok.column("stok", width=70, anchor="center")
-        self.tree_stok.column("terjual", width=70, anchor="center")
+        self.tree_stok.column("id", width=55, anchor="center")
+        self.tree_stok.column("nama", width=155, anchor="w")
+        self.tree_stok.column("kategori", width=110, anchor="w")
+        self.tree_stok.column("varian", width=65, anchor="center")
+        self.tree_stok.column("hpp", width=85, anchor="center")
+        self.tree_stok.column("harga_jual", width=85, anchor="center")
+        self.tree_stok.column("stok", width=50, anchor="center")
 
         self.tree_stok.pack(fill=tk.BOTH, expand=True, pady=6)
 
-        # Toolbar Restock
         btn_row = tk.Frame(left_box, bg=theme.BG_CARD)
         btn_row.pack(fill=tk.X)
 
@@ -90,8 +92,7 @@ class InventoryView(tk.Frame):
         )
         btn_tambah_stok.pack(side=tk.LEFT)
 
-        # Kanan: Tree Bahan Baku
-        right_box = tk.Frame(split, bg=theme.BG_CARD, width=380, highlightthickness=1,
+        right_box = tk.Frame(split, bg=theme.BG_CARD, width=390, highlightthickness=1,
                              highlightbackground=theme.BORDER_COLOR, padx=12, pady=10)
         right_box.pack(side=tk.RIGHT, fill=tk.BOTH)
         right_box.pack_propagate(False)
@@ -99,44 +100,63 @@ class InventoryView(tk.Frame):
         tk.Label(right_box, text="🌳 Pohon Taksonomi Resep & Bahan Baku", font=(theme.FONT_FAMILY, 10, "bold"),
                  bg=theme.BG_CARD, fg=theme.TEXT_DARK).pack(anchor="w")
 
-        tk.Label(right_box, text="Struktur Data Tree (Pre-Order Traversal & Cost per Gram)",
-                 font=(theme.FONT_FAMILY, 8), bg=theme.BG_CARD, fg=theme.TEXT_MUTED).pack(anchor="w", pady=(0, 6))
-
-        self.txt_tree = tk.Text(right_box, bg="#faf4ed", fg=theme.TEXT_DARK, font=("Consolas", 8),
-                                wrap=tk.NONE, relief="flat", padx=8, pady=8)
-        self.txt_tree.pack(fill=tk.BOTH, expand=True)
-
+        self.txt_tree = tk.Text(right_box, height=11, bg="#faf4ed", fg=theme.TEXT_DARK, font=("Consolas", 8),
+                                wrap=tk.NONE, relief="flat", padx=8, pady=6)
+        self.txt_tree.pack(fill=tk.BOTH, expand=True, pady=(4, 10))
         self._render_tree_text()
+
+        tk.Label(right_box, text="🎟️ Daftar Voucher Promo & Kuota", font=(theme.FONT_FAMILY, 10, "bold"),
+                 bg=theme.BG_CARD, fg=theme.PRIMARY).pack(anchor="w")
+
+        self.txt_voucher = tk.Text(right_box, height=6, bg="#faf4ed", fg=theme.TEXT_DARK, font=("Consolas", 8),
+                                   wrap=tk.NONE, relief="flat", padx=8, pady=6)
+        self.txt_voucher.pack(fill=tk.X, pady=(4, 0))
+        self._render_voucher_text()
 
     def perbarui_tabel_stok(self) -> None:
         for r in self.tree_stok.get_children():
             self.tree_stok.delete(r)
 
         for p in self.manager.katalog:
-            self.tree_stok.insert("", tk.END, values=(
-                p.id_produk,
-                p.nama_produk,
-                p.kategori,
-                f"Rp {p.hpp:,.0f}",
-                p.stok,
-                p.total_terjual
-            ))
+            for v in p.get_varian_porsi():
+                self.tree_stok.insert("", tk.END, values=(
+                    p.id_produk,
+                    p.nama_produk,
+                    p.kategori,
+                    v["kode_porsi"].upper(),
+                    f"Rp {v['harga_modal']:,.0f}",
+                    f"Rp {v['harga_jual']:,.0f}",
+                    v["stok"]
+                ))
+        self._render_voucher_text()
 
     def _render_tree_text(self) -> None:
         lines = self.manager.tree_resep.root.traverse_preorder()
+        self.txt_tree.config(state=tk.NORMAL)
         self.txt_tree.delete("1.0", tk.END)
         self.txt_tree.insert(tk.END, "\n".join(lines))
         self.txt_tree.config(state=tk.DISABLED)
 
+    def _render_voucher_text(self) -> None:
+        lines = []
+        for v in self.manager.vouchers:
+            lines.append(f"[{v.status_voucher:8}] {v.kode:11} | Kuota: {v.kuota:3} | Min: Rp {v.min_belanja:,.0f}")
+        self.txt_voucher.config(state=tk.NORMAL)
+        self.txt_voucher.delete("1.0", tk.END)
+        self.txt_voucher.insert(tk.END, "\n".join(lines))
+        self.txt_voucher.config(state=tk.DISABLED)
+
     def _aksi_tambah_stok_cepat(self) -> None:
         sel = self.tree_stok.selection()
         if not sel:
-            messagebox.showwarning("Pilih Data", "Pilih produk yang ingin ditambah stoknya.")
+            messagebox.showwarning("Pilih Data", "Pilih baris varian produk yang ingin ditambah stoknya.")
             return
-        id_p = self.tree_stok.item(sel[0], "values")[0]
-        self.manager.update_stok_produk(id_p, 10)
+        vals = self.tree_stok.item(sel[0], "values")
+        id_p = vals[0]
+        kode_porsi = vals[3].lower()
+        self.manager.update_stok_produk(id_p, 10, kode_porsi)
         self.perbarui_tabel_stok()
-        messagebox.showinfo("Sukses", f"Stok {id_p} berhasil ditambah +10 unit.")
+        messagebox.showinfo("Sukses", f"Stok {id_p} ({kode_porsi.upper()}) berhasil ditambah +10 unit.")
 
     def _dialog_tambah_produk(self) -> None:
         dialog = tk.Toplevel(self)
@@ -153,12 +173,12 @@ class InventoryView(tk.Frame):
 
         tk.Label(form, text="Kategori (Inheritance):", bg=theme.BG_CARD).grid(row=0, column=0, sticky="w", pady=3)
         var_kat = tk.StringVar(value="Cake & Tart")
-        cb_kat = ttk.Combobox(form, textvariable=var_kat, values=["Cake & Tart", "Pastry & Croissant", "Donat Gourmet"], state="readonly")
+        cb_kat = ttk.Combobox(form, textvariable=var_kat, values=["Cake & Tart", "Artisan Pastry", "Donat Empuk", "Cookies & Macaron"], state="readonly")
         cb_kat.grid(row=0, column=1, sticky="ew", pady=3)
 
         tk.Label(form, text="ID Produk:", bg=theme.BG_CARD).grid(row=1, column=0, sticky="w", pady=3)
         ent_id = ttk.Entry(form)
-        ent_id.insert(0, f"MNU-{len(self.manager.katalog) + 1:02d}")
+        ent_id.insert(0, f"DM-{len(self.manager.katalog) + 1:02d}")
         ent_id.grid(row=1, column=1, sticky="ew", pady=3)
 
         tk.Label(form, text="Nama Kue:", bg=theme.BG_CARD).grid(row=2, column=0, sticky="w", pady=3)
@@ -192,11 +212,12 @@ class InventoryView(tk.Frame):
                 stok_val = int(ent_stok.get())
                 kat_val = var_kat.get()
 
-                # Polimorfisme konstruksi subclass
                 if "Cake" in kat_val:
                     obj = CakeTart(id_val, nama_val, hpp_val, margin_val, stok_val, 18, "Ganache Chocolate")
                 elif "Pastry" in kat_val:
                     obj = PastryCroissant(id_val, nama_val, hpp_val, margin_val, stok_val, 27, 3)
+                elif "Cookies" in kat_val:
+                    obj = CookiesMacaron(id_val, nama_val, hpp_val, margin_val, stok_val, "Belgian Choco & Almond", True)
                 else:
                     obj = DonatGourmet(id_val, nama_val, hpp_val, margin_val, stok_val, "Berry Glaze", "Choco Cream")
 
@@ -210,4 +231,3 @@ class InventoryView(tk.Frame):
         btn_save = tk.Button(dialog, text="Simpan Produk", bg=theme.PRIMARY, fg="white",
                              font=(theme.FONT_FAMILY, 9, "bold"), relief="flat", padx=14, pady=6, command=simpan)
         btn_save.pack(pady=12)
-

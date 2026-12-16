@@ -26,7 +26,7 @@ class PastryCroissant(ProdukBakery):
                  margin_persen: float = 38.0, stok_awal: int = 25,
                  layer_butter: int = 27, menit_hangat: int = 3,
                  deskripsi: str = "", gambar_file: str = "croissant.jpg"):
-        super().__init__(id_produk, nama_produk, "Pastry & Croissant", hpp, margin_persen, stok_awal, deskripsi, gambar_file)
+        super().__init__(id_produk, nama_produk, "Artisan Pastry", hpp, margin_persen, stok_awal, deskripsi, gambar_file)
 
         self.__layer_butter: int = int(layer_butter)
         self.__menit_hangat: int = int(menit_hangat)

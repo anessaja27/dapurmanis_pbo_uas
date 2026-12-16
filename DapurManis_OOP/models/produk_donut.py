@@ -22,7 +22,7 @@ class DonatGourmet(ProdukBakery):
                  margin_persen: float = 35.0, stok_awal: int = 30,
                  glaze: str = "Classic Sugar Glaze", filling: str = "Tanpa Isian",
                  deskripsi: str = "", gambar_file: str = "donat_boston.jpg"):
-        super().__init__(id_produk, nama_produk, "Donat Gourmet", hpp, margin_persen, stok_awal, deskripsi, gambar_file)
+        super().__init__(id_produk, nama_produk, "Donat Empuk", hpp, margin_persen, stok_awal, deskripsi, gambar_file)
 
         self.__glaze: str = glaze
         self.__filling: str = filling

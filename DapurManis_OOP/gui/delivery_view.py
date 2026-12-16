@@ -1,11 +1,11 @@
 # ==============================================================================
 # File: gui/delivery_view.py
-# Deskripsi: Tampilan Peta Rute Pengiriman Kurir Dapur Manis (Algoritma Dijkstra)
-# dengan Animasi Kanvas Interaktif.
+# Deskripsi: Tampilan Peta Rute Pengiriman Kurir Dapur Manis (Algoritma Dijkstra
+# + Haversine Stored Function BDL `fn_hitung_jarak_km` & `fn_hitung_ongkir`).
 # ==============================================================================
 
 import tkinter as tk
-from tkinter import ttk, messagebox
+from tkinter import ttk
 from typing import List
 
 from services.bakery_manager import BakeryManager
@@ -14,7 +14,7 @@ from gui import theme
 
 class DeliveryView(tk.Frame):
     """
-    Panel Antarmuka Rute Pengiriman Kurir & Visualisasi Algoritma Dijkstra di Surabaya.
+    Panel Antarmuka Rute Pengiriman Kurir & Visualisasi Algoritma Dijkstra + Haversine.
     """
 
     def __init__(self, parent: tk.Widget, manager: BakeryManager):
@@ -31,26 +31,25 @@ class DeliveryView(tk.Frame):
 
         tk.Label(
             top_bar,
-            text="🛵 Rute Pengiriman Kurir & Navigasi Algoritma Dijkstra",
+            text="🛵 Rute Kurir, Haversine & Ongkir Otomatis (fn_hitung_ongkir)",
             font=(theme.FONT_FAMILY, 13, "bold"),
             bg=theme.BG_CARD,
             fg=theme.PRIMARY
         ).pack(anchor="w")
 
+        toko = self.manager.toko_config
         tk.Label(
             top_bar,
-            text="Penghitungan rute tercepat pengantaran kue di area Surabaya dengan animasi kurir bergerak.",
+            text=f"Titik Pusat: {toko.get('nama_toko')} ({toko.get('latitude')}, {toko.get('longitude')}) | Ongkir Dasar: Rp {toko.get('ongkir_dasar', 5000):,.0f} (<= {toko.get('jarak_dasar_km', 2)} km) + Rp {toko.get('tarif_per_km', 2500):,.0f}/km",
             font=(theme.FONT_FAMILY, 8),
             bg=theme.BG_CARD,
             fg=theme.TEXT_MUTED
         ).pack(anchor="w", pady=(2, 0))
 
-        # Kontainer 2 Kolom (Kiri: Kontrol & Hasil Dijkstra, Kanan: Canvas Peta)
         split = tk.Frame(self, bg=theme.BG_MAIN)
         split.pack(fill=tk.BOTH, expand=True, padx=15, pady=(0, 15))
 
-        # Kiri: Form Rute
-        left_box = tk.Frame(split, bg=theme.BG_CARD, width=320, highlightthickness=1,
+        left_box = tk.Frame(split, bg=theme.BG_CARD, width=340, highlightthickness=1,
                             highlightbackground=theme.BORDER_COLOR, padx=14, pady=12)
         left_box.pack(side=tk.LEFT, fill=tk.Y, padx=(0, 10))
         left_box.pack_propagate(False)
@@ -68,28 +67,29 @@ class DeliveryView(tk.Frame):
         cb_asal.bind("<<ComboboxSelected>>", lambda e: self._kalkulasi_rute())
 
         tk.Label(form_rute, text="Lokasi Pembeli:", font=(theme.FONT_FAMILY, 8, "bold"), bg=theme.BG_CARD).grid(row=1, column=0, sticky="w", pady=3)
-        self.var_tujuan = tk.StringVar(value="Kampus UNESA Ketintang")
+        self.var_tujuan = tk.StringVar(value="Royal Plaza Surabaya")
         cb_tujuan = ttk.Combobox(form_rute, textvariable=self.var_tujuan, values=self.manager.graph.get_daftar_lokasi(), state="readonly")
         cb_tujuan.grid(row=1, column=1, sticky="ew", pady=3)
         cb_tujuan.bind("<<ComboboxSelected>>", lambda e: self._kalkulasi_rute())
 
         form_rute.columnconfigure(1, weight=1)
 
-        # Hasil Dijkstra
-        res_box = tk.LabelFrame(left_box, text="Hasil Rute Optimal (Dijkstra)", font=(theme.FONT_FAMILY, 8, "bold"),
+        res_box = tk.LabelFrame(left_box, text="Kalkulasi Rute Dijkstra & Stored Function BDL", font=(theme.FONT_FAMILY, 8, "bold"),
                                 bg=theme.BG_CARD, fg=theme.PRIMARY, padx=10, pady=8)
         res_box.pack(fill=tk.X, pady=12)
 
-        self.lbl_jarak = tk.Label(res_box, text="Jarak Tempuh: - km", font=(theme.FONT_FAMILY, 8), bg=theme.BG_CARD, fg=theme.TEXT_DARK)
+        self.lbl_jarak = tk.Label(res_box, text="Jarak Rute Dijkstra: - km", font=(theme.FONT_FAMILY, 8), bg=theme.BG_CARD, fg=theme.TEXT_DARK)
         self.lbl_jarak.pack(anchor="w")
+
+        self.lbl_haversine = tk.Label(res_box, text="Jarak Lurus Haversine: - km", font=(theme.FONT_FAMILY, 8), bg=theme.BG_CARD, fg=theme.TEXT_MUTED)
+        self.lbl_haversine.pack(anchor="w")
 
         self.lbl_waktu = tk.Label(res_box, text="Estimasi Waktu: - menit", font=(theme.FONT_FAMILY, 8), bg=theme.BG_CARD, fg=theme.TEXT_DARK)
         self.lbl_waktu.pack(anchor="w")
 
-        self.lbl_ongkir = tk.Label(res_box, text="Tarif Ongkir: Rp -", font=(theme.FONT_FAMILY, 9, "bold"), bg=theme.BG_CARD, fg=theme.PRIMARY)
-        self.lbl_ongkir.pack(anchor="w", pady=(3, 0))
+        self.lbl_ongkir = tk.Label(res_box, text="Tarif Ongkir (fn_hitung_ongkir): Rp -", font=(theme.FONT_FAMILY, 9, "bold"), bg=theme.BG_CARD, fg=theme.PRIMARY)
+        self.lbl_ongkir.pack(anchor="w", pady=(4, 0))
 
-        # Tombol Animasi
         btn_anim = tk.Button(
             left_box, text="🛵 Simulasikan Motor Kurir", bg=theme.PRIMARY, fg="white",
             font=(theme.FONT_FAMILY, 9, "bold"), relief="flat", padx=10, pady=8,
@@ -97,7 +97,6 @@ class DeliveryView(tk.Frame):
         )
         btn_anim.pack(fill=tk.X, pady=(10, 4))
 
-        # Kanan: Canvas Peta
         right_box = tk.Frame(split, bg=theme.BG_CARD, highlightthickness=1, highlightbackground=theme.BORDER_COLOR)
         right_box.pack(side=tk.RIGHT, fill=tk.BOTH, expand=True)
 
@@ -116,7 +115,6 @@ class DeliveryView(tk.Frame):
         ox = 35
         oy = 20
 
-        # 1. Gambar Jalan Edges
         garis_tergambar = set()
         for u, neighbors in adj.items():
             if u not in nodes:
@@ -135,7 +133,6 @@ class DeliveryView(tk.Frame):
                 x2 = nodes[v]["x"] * scale_x + ox
                 y2 = nodes[v]["y"] * scale_y + oy
 
-                # Cek rute aktif
                 is_active = False
                 if self.active_path and len(self.active_path) > 1:
                     for i in range(len(self.active_path) - 1):
@@ -150,10 +147,8 @@ class DeliveryView(tk.Frame):
                 else:
                     self.canvas.create_line(x1, y1, x2, y2, fill="#ebdcd0", width=2)
 
-                # Jarak label
                 self.canvas.create_text((x1 + x2)/2, (y1 + y2)/2, text=f"{dist} km", font=(theme.FONT_FAMILY, 7), fill="#a89083")
 
-        # 2. Gambar Titik Gedung Nodes
         for nama, data in nodes.items():
             cx = data["x"] * scale_x + ox
             cy = data["y"] * scale_y + oy
@@ -183,8 +178,6 @@ class DeliveryView(tk.Frame):
 
             self.canvas.create_oval(cx - r, cy - r, cx + r, cy + r, fill=bg_c, outline=ol_c, width=2)
             self.canvas.create_text(cx, cy, text=sym, font=(theme.FONT_FAMILY, 8, "bold"), fill="white" if (in_path or is_asal or is_tujuan) else theme.TEXT_DARK)
-
-            # Label nama titik
             self.canvas.create_text(cx, cy + r + 10, text=nama, font=(theme.FONT_FAMILY, 7, "bold"), fill=theme.TEXT_DARK)
 
     def _kalkulasi_rute(self) -> None:
@@ -194,7 +187,14 @@ class DeliveryView(tk.Frame):
         path, jarak_km, menit, ongkir = self.manager.graph.dijkstra_rute_terdekat(asal, tujuan)
         self.active_path = path
 
-        self.lbl_jarak.config(text=f"Jarak Tempuh: {jarak_km:.2f} km")
+        n1 = self.manager.graph.nodes.get(asal, {})
+        n2 = self.manager.graph.nodes.get(tujuan, {})
+        jarak_hav = 0.0
+        if "lat" in n1 and "lat" in n2:
+            jarak_hav = self.manager.graph.hitung_jarak_haversine(n1["lat"], n1["lng"], n2["lat"], n2["lng"])
+
+        self.lbl_jarak.config(text=f"Jarak Rute Dijkstra: {jarak_km:.2f} km")
+        self.lbl_haversine.config(text=f"Jarak Lurus Haversine: {jarak_hav:.2f} km")
         self.lbl_waktu.config(text=f"Estimasi Waktu: {menit} menit")
         self.lbl_ongkir.config(text=f"Tarif Ongkir: Rp {ongkir:,.0f}")
 
@@ -243,4 +243,3 @@ class DeliveryView(tk.Frame):
                 self.after(35, langkah, seg + 1, 0)
 
         langkah(0, 0)
-

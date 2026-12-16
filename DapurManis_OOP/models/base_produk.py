@@ -2,11 +2,12 @@
 # File: models/base_produk.py
 # Deskripsi: Kelas Induk Abstrak (Base Class) untuk Produk Bakery Dapur Manis.
 # Mengimplementasikan prinsip Encapsulation dengan access modifier (private,
-# protected, public) serta metode getter dan setter yang aman.
+# protected, public), validasi setter, serta dukungan multi-varian porsi
+# (Slice, Half, Whole) sesuai tabel `produk` dan `varian_porsi` di db_dapurmanis.
 # ==============================================================================
 
 from abc import ABC, abstractmethod
-from typing import Dict, Any
+from typing import Dict, Any, List, Optional
 
 
 class ProdukBakery(ABC):
@@ -18,7 +19,7 @@ class ProdukBakery(ABC):
        oleh kelas turunan (child class).
     2. Encapsulation:
        - Atribut Private (__): Melindungi data rahasia seperti HPP (Harga Pokok Produksi),
-         persentase margin keuntungan, jumlah stok, dan komposisi formula resep.
+         persentase margin keuntungan, jumlah stok, dan daftar varian porsi SKU.
        - Atribut Protected (_): Atribut umum yang diwarisi subclass seperti ID produk,
          nama kue, kategori, dan deskripsi.
        - Getter & Setter: Mencegah data tidak valid dengan Exception handling (ValueError).
@@ -40,6 +41,7 @@ class ProdukBakery(ABC):
         self.__margin_keuntungan_persen: float = 40.0
         self.__stok: int = 0
         self.__total_terjual: int = 0
+        self.__varian_porsi: List[Dict[str, Any]] = []
 
         # Inisialisasi melalui setter ber-validasi
         self.set_hpp(hpp)
@@ -72,7 +74,7 @@ class ProdukBakery(ABC):
 
     @property
     def status_tersedia(self) -> bool:
-        return self._status_tersedia and (self.__stok > 0)
+        return self._status_tersedia and (self.get_stok() > 0)
 
     # --- HPP (Private Attribute) ---
     @property
@@ -103,25 +105,45 @@ class ProdukBakery(ABC):
     # --- Stok Produk (Private Attribute) ---
     @property
     def stok(self) -> int:
+        if self.__varian_porsi:
+            return sum(int(v["stok"]) for v in self.__varian_porsi)
         return self.__stok
 
     def get_stok(self) -> int:
-        return self.__stok
+        return self.stok
 
     def set_stok(self, jumlah: int) -> None:
         if not isinstance(jumlah, int) or jumlah < 0:
             raise ValueError("Jumlah stok produk harus berupa bilangan bulat non-negatif (>= 0).")
         self.__stok = jumlah
+        if self.__varian_porsi:
+            self.__varian_porsi[0]["stok"] = jumlah
 
-    def tambah_stok(self, jumlah: int) -> None:
+    def tambah_stok(self, jumlah: int, kode_porsi: Optional[str] = None) -> None:
         if jumlah <= 0:
             raise ValueError("Jumlah penambahan stok harus lebih dari 0.")
+        if self.__varian_porsi:
+            target = self.get_varian(kode_porsi) if kode_porsi else self.__varian_porsi[0]
+            if target:
+                target["stok"] += jumlah
+                return
         self.__stok += jumlah
 
-    def kurangi_stok(self, jumlah: int) -> None:
+    def kurangi_stok(self, jumlah: int, kode_porsi: Optional[str] = None) -> None:
         """Mengurangi stok saat terjadi transaksi penjualan dengan validasi ketersediaan."""
         if jumlah <= 0:
             raise ValueError("Jumlah pengurangan stok harus bernilai positif.")
+        if self.__varian_porsi:
+            target = self.get_varian(kode_porsi) if kode_porsi else self.__varian_porsi[0]
+            if target:
+                if jumlah > target["stok"]:
+                    raise ValueError(
+                        f"Stok untuk '{self._nama_produk}' ({target['nama_porsi']}) tidak mencukupi! "
+                        f"(Tersedia: {target['stok']}, Diminta: {jumlah})"
+                    )
+                target["stok"] -= jumlah
+                self.__total_terjual += jumlah
+                return
         if jumlah > self.__stok:
             raise ValueError(f"Stok untuk '{self._nama_produk}' tidak mencukupi! (Tersedia: {self.__stok}, Diminta: {jumlah})")
         self.__stok -= jumlah
@@ -130,6 +152,38 @@ class ProdukBakery(ABC):
     @property
     def total_terjual(self) -> int:
         return self.__total_terjual
+
+    # --- Varian Porsi (Slice, Half, Whole) ---
+    def set_varian_porsi(self, daftar_varian: List[Dict[str, Any]]) -> None:
+        """Mengatur daftar varian porsi SKU dari tabel varian_porsi."""
+        self.__varian_porsi = list(daftar_varian)
+        if self.__varian_porsi:
+            self.__stok = int(self.__varian_porsi[0].get("stok", self.__stok))
+
+    def get_varian_porsi(self) -> List[Dict[str, Any]]:
+        """Mengembalikan salinan daftar varian porsi agar aman dari manipulasi luar."""
+        if self.__varian_porsi:
+            return [dict(v) for v in self.__varian_porsi]
+        return [{
+            "id_varian": 0,
+            "kode_porsi": "slice",
+            "nama_porsi": "Reguler / 1 Porsi",
+            "keterangan_porsi": "Porsi standar",
+            "icon_porsi": "🍰",
+            "harga_modal": self.__hpp,
+            "harga_jual": self.hitung_harga_jual(),
+            "stok": self.__stok
+        }]
+
+    def get_varian(self, kode_porsi: Optional[str] = None) -> Optional[Dict[str, Any]]:
+        """Mengambil data varian tertentu berdasarkan kode_porsi ('slice', 'half', 'whole')."""
+        if not self.__varian_porsi:
+            return None
+        if kode_porsi:
+            for v in self.__varian_porsi:
+                if v["kode_porsi"].lower() == kode_porsi.lower() or v["nama_porsi"].lower() == kode_porsi.lower():
+                    return v
+        return self.__varian_porsi[0]
 
     # --------------------------------------------------------------------------
     # POLYMORPHISM: Abstract Methods (Wajib di-override oleh Subclass)
@@ -166,9 +220,9 @@ class ProdukBakery(ABC):
             "hpp": self.__hpp,
             "margin_persen": self.__margin_keuntungan_persen,
             "harga_jual": self.hitung_harga_jual(),
-            "stok": self.__stok,
+            "stok": self.get_stok(),
             "total_terjual": self.__total_terjual,
             "lama_simpan_hari": self.hitung_lama_simpan_hari(),
-            "instruksi_simpan": self.get_instruksi_penyimpanan()
+            "instruksi_simpan": self.get_instruksi_penyimpanan(),
+            "varian_porsi": self.get_varian_porsi()
         }
-

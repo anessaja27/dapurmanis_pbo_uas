@@ -100,6 +100,9 @@ CREATE TABLE pesanan (
     waktu_kirim VARCHAR(30) NOT NULL DEFAULT '10:00 - 12:00',
     opsi_pengiriman ENUM('delivery', 'pickup') NOT NULL DEFAULT 'delivery',
     alamat_tujuan VARCHAR(255) NOT NULL,
+    latitude_tujuan DECIMAL(10,7) DEFAULT NULL,
+    longitude_tujuan DECIMAL(10,7) DEFAULT NULL,
+    jarak_km DECIMAL(6,2) DEFAULT NULL,
     catatan_pesanan VARCHAR(255) NOT NULL DEFAULT 'Tidak ada catatan',
     metode_bayar VARCHAR(50) NOT NULL DEFAULT 'QRIS',
     subtotal_produk DECIMAL(10,2) NOT NULL,
@@ -112,6 +115,21 @@ CREATE TABLE pesanan (
     CONSTRAINT fk_pesanan_voucher FOREIGN KEY (id_voucher) 
         REFERENCES voucher_promo(id_voucher) ON UPDATE CASCADE ON DELETE SET NULL
 ) ENGINE=InnoDB;
+
+-- 9. Tabel Pengaturan Lokasi Toko & Tarif Ongkir Berbasis Jarak
+CREATE TABLE pengaturan_toko (
+    id_toko INT PRIMARY KEY DEFAULT 1,
+    nama_toko VARCHAR(100) NOT NULL DEFAULT 'Dapur Manis Bakery & Patisserie',
+    alamat_toko VARCHAR(255) NOT NULL DEFAULT 'Jl. Cempaka Manis No. 45, Surabaya',
+    latitude DECIMAL(10,7) NOT NULL DEFAULT -7.3114000,
+    longitude DECIMAL(10,7) NOT NULL DEFAULT 112.7289000,
+    ongkir_dasar DECIMAL(10,2) NOT NULL DEFAULT 5000.00,
+    jarak_dasar_km DECIMAL(5,2) NOT NULL DEFAULT 2.00,
+    tarif_per_km DECIMAL(10,2) NOT NULL DEFAULT 2500.00
+) ENGINE=InnoDB;
+
+INSERT INTO pengaturan_toko (id_toko, nama_toko, alamat_toko, latitude, longitude, ongkir_dasar, jarak_dasar_km, tarif_per_km) VALUES
+(1, 'Dapur Manis Bakery & Patisserie', 'Jl. Cempaka Manis No. 45, Surabaya', -7.3114000, 112.7289000, 5000.00, 2.00, 2500.00);
 
 -- 8. Tabel Detail Pesanan (75 Baris Data Item Keranjang)
 CREATE TABLE detail_pesanan (
@@ -494,6 +512,55 @@ GRANT SELECT ON db_dapurmanis.voucher_promo TO 'kasir_dapur'@'localhost';
 GRANT SELECT, INSERT ON db_dapurmanis.pelanggan TO 'kasir_dapur'@'localhost';
 GRANT SELECT, INSERT ON db_dapurmanis.pesanan TO 'kasir_dapur'@'localhost';
 GRANT SELECT, INSERT ON db_dapurmanis.detail_pesanan TO 'kasir_dapur'@'localhost';
+GRANT SELECT ON db_dapurmanis.pengaturan_toko TO 'kasir_dapur'@'localhost';
+
+-- Stored Function Basis Data Lanjut: Hitung Jarak (Haversine) & Ongkos Kirim Otomatis
+DELIMITER $$
+CREATE FUNCTION fn_hitung_jarak_km(
+    lat1 DECIMAL(10,7), lon1 DECIMAL(10,7),
+    lat2 DECIMAL(10,7), lon2 DECIMAL(10,7)
+) RETURNS DECIMAL(6,2)
+DETERMINISTIC
+BEGIN
+    DECLARE r_earth DOUBLE DEFAULT 6371.0;
+    DECLARE dlat DOUBLE;
+    DECLARE dlon DOUBLE;
+    DECLARE a DOUBLE;
+    DECLARE c DOUBLE;
+    SET dlat = RADIANS(lat2 - lat1);
+    SET dlon = RADIANS(lon2 - lon1);
+    SET a = SIN(dlat / 2) * SIN(dlat / 2) +
+            COS(RADIANS(lat1)) * COS(RADIANS(lat2)) *
+            SIN(dlon / 2) * SIN(dlon / 2);
+    SET c = 2 * ATAN2(SQRT(a), SQRT(1 - a));
+    RETURN ROUND(r_earth * c, 2);
+END$$
+
+CREATE FUNCTION fn_hitung_ongkir(jarak DECIMAL(6,2)) RETURNS DECIMAL(10,2)
+READS SQL DATA
+BEGIN
+    DECLARE v_dasar DECIMAL(10,2) DEFAULT 5000.00;
+    DECLARE v_jarak_dasar DECIMAL(5,2) DEFAULT 2.00;
+    DECLARE v_per_km DECIMAL(10,2) DEFAULT 2500.00;
+    DECLARE v_tambahan_km INT DEFAULT 0;
+
+    SELECT ongkir_dasar, jarak_dasar_km, tarif_per_km
+    INTO v_dasar, v_jarak_dasar, v_per_km
+    FROM pengaturan_toko
+    WHERE id_toko = 1
+    LIMIT 1;
+
+    IF jarak <= v_jarak_dasar THEN
+        RETURN v_dasar;
+    END IF;
+
+    SET v_tambahan_km = CEIL(jarak - v_jarak_dasar);
+    RETURN v_dasar + (v_tambahan_km * v_per_km);
+END$$
+DELIMITER ;
+
+GRANT EXECUTE ON FUNCTION db_dapurmanis.fn_hitung_jarak_km TO 'kasir_dapur'@'localhost';
+GRANT EXECUTE ON FUNCTION db_dapurmanis.fn_hitung_ongkir TO 'kasir_dapur'@'localhost';
 
 GRANT SELECT, UPDATE (status_pesanan) ON db_dapurmanis.v_antrean_dapur TO 'baker_dapur'@'localhost';
 GRANT SELECT (id_varian, id_produk, nama_porsi, stok), UPDATE (stok) 

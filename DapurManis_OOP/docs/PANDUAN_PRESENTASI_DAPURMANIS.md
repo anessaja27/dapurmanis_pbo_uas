@@ -1,6 +1,6 @@
 # 🎤 PANDUAN & SKRIP PRESENTASI DEMO PROYEK UAS PBO
 ## Dapur Manis Enterprise - Bakery Management & Smart POS System
-**Program Studi:** Sarjana Terapan (D4) Manajemen Informatika / 2024  
+**Program Studi:** Sarjana Terapan (D4) Manajemen Informatika / 2025  
 **Fakultas Vokasi - Universitas Negeri Surabaya (UNESA)**  
 **Mata Kuliah:** Pemrograman Berorientasi Objek (4 SKS) &bull; Semester Gasal 2025/2026  
 
